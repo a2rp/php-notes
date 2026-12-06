@@ -94,3 +94,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 062 - Format Dates and Times in PHP](chapters/062-format-dates-and-times-in-php.md)
 - [Chapter 063 - Reuse PHP Files with Include and Require](chapters/063-reuse-php-files-with-include-and-require.md)
 - [Chapter 064 - Work with Files in PHP](chapters/064-work-with-files-in-php.md)
+- [Chapter 065 - Open, Read, and Close Files](chapters/065-open-read-and-close-files.md)
