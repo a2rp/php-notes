@@ -127,3 +127,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 089 - Connect PHP to a MySQL Database](chapters/089-connect-php-to-a-mysql-database.md)
 - [Chapter 090 - Open a MySQL Connection from PHP](chapters/090-open-a-mysql-connection-from-php.md)
 - [Chapter 091 - Create a MySQL Database](chapters/091-create-a-mysql-database.md)
+- [Chapter 092 - Create a MySQL Table](chapters/092-create-a-mysql-table.md)
