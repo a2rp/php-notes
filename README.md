@@ -40,6 +40,8 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter b
 
 - [Chapter 020 - Define PHP Constants](chapters/020-define-php-constants.md)
 
+- [Chapter 021 - Read PHP Magic Constants](chapters/021-read-php-magic-constants.md)
+
 - [Chapter 004 - Write Basic PHP Syntax](chapters/004-write-basic-php-syntax.md)
 
 - [Chapter 003 - Run PHP on Your Computer](chapters/003-run-php-on-your-computer.md)
