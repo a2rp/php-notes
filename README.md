@@ -12,6 +12,8 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter b
 
 - [Chapter 006 - Write Multiline PHP Comments](chapters/006-write-multiline-php-comments.md)
 
+- [Chapter 007 - Store Values in PHP Variables](chapters/007-store-values-in-php-variables.md)
+
 - [Chapter 004 - Write Basic PHP Syntax](chapters/004-write-basic-php-syntax.md)
 
 - [Chapter 003 - Run PHP on Your Computer](chapters/003-run-php-on-your-computer.md)
