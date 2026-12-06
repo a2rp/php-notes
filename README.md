@@ -110,6 +110,8 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter b
 
 - [Chapter 055 - Match Text with Regular Expressions](chapters/055-match-text-with-regular-expressions.md)
 
+- [Chapter 056 - Use PHP Regular Expression Functions](chapters/056-use-php-regular-expression-functions.md)
+
 - [Chapter 004 - Write Basic PHP Syntax](chapters/004-write-basic-php-syntax.md)
 
 - [Chapter 003 - Run PHP on Your Computer](chapters/003-run-php-on-your-computer.md)
