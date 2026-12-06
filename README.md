@@ -89,7 +89,7 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 060 - Validate Email Addresses and Website URLs](chapters/060-validate-email-addresses-and-website-urls.md)
 - [Chapter 061 - Build a Complete Validated PHP Form](chapters/061-build-a-complete-validated-php-form.md)
 
-## Dates and reusable application building blocks
+## Dates, files, state, and PHP utilities
 
 - [Chapter 062 - Format Dates and Times in PHP](chapters/062-format-dates-and-times-in-php.md)
 - [Chapter 063 - Reuse PHP Files with Include and Require](chapters/063-reuse-php-files-with-include-and-require.md)
@@ -103,3 +103,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 071 - Apply Advanced PHP Filters](chapters/071-apply-advanced-php-filters.md)
 - [Chapter 072 - Pass Functions as Callbacks](chapters/072-pass-functions-as-callbacks.md)
 - [Chapter 073 - Encode and Decode JSON in PHP](chapters/073-encode-and-decode-json-in-php.md)
+- [Chapter 074 - Handle Exceptions in PHP](chapters/074-handle-exceptions-in-php.md)
