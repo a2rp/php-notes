@@ -87,3 +87,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 058 - Validate Form Input on the Server](chapters/058-validate-form-input-on-the-server.md)
 - [Chapter 059 - Require Important Form Fields](chapters/059-require-important-form-fields.md)
 - [Chapter 060 - Validate Email Addresses and Website URLs](chapters/060-validate-email-addresses-and-website-urls.md)
+- [Chapter 061 - Build a Complete Validated PHP Form](chapters/061-build-a-complete-validated-php-form.md)
