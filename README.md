@@ -56,6 +56,8 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter b
 
 - [Chapter 028 - Select a Case with switch](chapters/028-select-a-case-with-switch.md)
 
+- [Chapter 029 - Return Values with match](chapters/029-return-values-with-match.md)
+
 - [Chapter 004 - Write Basic PHP Syntax](chapters/004-write-basic-php-syntax.md)
 
 - [Chapter 003 - Run PHP on Your Computer](chapters/003-run-php-on-your-computer.md)
