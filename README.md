@@ -95,3 +95,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 063 - Reuse PHP Files with Include and Require](chapters/063-reuse-php-files-with-include-and-require.md)
 - [Chapter 064 - Work with Files in PHP](chapters/064-work-with-files-in-php.md)
 - [Chapter 065 - Open, Read, and Close Files](chapters/065-open-read-and-close-files.md)
+- [Chapter 066 - Create and Write PHP Files](chapters/066-create-and-write-php-files.md)
