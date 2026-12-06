@@ -1,0 +1,10 @@
+# PHP Notes
+
+Beginner-friendly PHP learning notes with original explanations, practical examples, solved questions, exercises, and coding challenges.
+
+Start with Chapter 001 and follow the numbered chapters in order. Each chapter builds on earlier ideas and includes worked practice.
+
+## PHP foundations
+
+- [Chapter 001 - Follow a Practical Path into PHP](chapters/001-follow-a-practical-path-into-php.md)
+
