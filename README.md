@@ -68,6 +68,8 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter b
 
 - [Chapter 034 - Process Arrays with foreach](chapters/034-process-arrays-with-foreach.md)
 
+- [Chapter 035 - Stop a Loop with break](chapters/035-stop-a-loop-with-break.md)
+
 - [Chapter 004 - Write Basic PHP Syntax](chapters/004-write-basic-php-syntax.md)
 
 - [Chapter 003 - Run PHP on Your Computer](chapters/003-run-php-on-your-computer.md)
