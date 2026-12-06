@@ -117,3 +117,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 082 - Design Base Types with Abstract Classes](chapters/082-design-base-types-with-abstract-classes.md)
 - [Chapter 083 - Require Behavior with Interfaces](chapters/083-require-behavior-with-interfaces.md)
 - [Chapter 084 - Share Methods with Traits](chapters/084-share-methods-with-traits.md)
+- [Chapter 085 - Call Static Class Methods](chapters/085-call-static-class-methods.md)
