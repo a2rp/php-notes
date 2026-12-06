@@ -88,3 +88,7 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 059 - Require Important Form Fields](chapters/059-require-important-form-fields.md)
 - [Chapter 060 - Validate Email Addresses and Website URLs](chapters/060-validate-email-addresses-and-website-urls.md)
 - [Chapter 061 - Build a Complete Validated PHP Form](chapters/061-build-a-complete-validated-php-form.md)
+
+## Dates and reusable application building blocks
+
+- [Chapter 062 - Format Dates and Times in PHP](chapters/062-format-dates-and-times-in-php.md)

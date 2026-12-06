@@ -6,8 +6,8 @@
 
 **Core idea:** A dependable form combines accessible HTML, defensive request handling, server-side validation, safe output, and clear success or error feedback.
 
-| [Previous: Validate Email Addresses and Website URLs](060-validate-email-addresses-and-website-urls.md) | [All chapters](../README.md) |
-| --- | :---: |
+| [Previous: Validate Email Addresses and Website URLs](060-validate-email-addresses-and-website-urls.md) | [All chapters](../README.md) | [Next: Format Dates and Times in PHP](062-format-dates-and-times-in-php.md) |
+| --- | :---: | ---: |
 
 ## Plan the complete form
 
@@ -235,5 +235,5 @@ $safe = static fn (string $value): string =>
 
 This solution validates the selected session against a server-side allowlist instead of trusting the options visible in the browser.
 
-| [Previous: Validate Email Addresses and Website URLs](060-validate-email-addresses-and-website-urls.md) | [All chapters](../README.md) |
-| --- | :---: |
+| [Previous: Validate Email Addresses and Website URLs](060-validate-email-addresses-and-website-urls.md) | [All chapters](../README.md) | [Next: Format Dates and Times in PHP](062-format-dates-and-times-in-php.md) |
+| --- | :---: | ---: |
