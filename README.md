@@ -1,6 +1,6 @@
 # PHP Notes
 
-A complete, beginner-friendly path for learning PHP through 115 numbered chapters. The notes move from PHP's first syntax and data types to forms, files, object-oriented programming, databases, XML, and asynchronous browser requests.
+A complete, beginner-friendly path for learning PHP through 123 numbered chapters. The notes move from PHP's first syntax and data types to forms, files, object-oriented programming, databases, XML, asynchronous browser requests, Composer, modern PHP, testing, security, APIs, application structure, and deployment.
 
 Examples and explanations are written for this course, with practical situations, review questions, solved exercises, and coding challenges. Work through the chapters in order so each new idea builds on earlier ones.
 
@@ -37,6 +37,7 @@ Treat submitted data as untrusted, validate it for the task, and escape it for i
 | 103-107 | XML parsing with SimpleXML, Expat, and DOM |
 | 108-113 | Asynchronous browser requests, PHP endpoints, database results, live search, and polling |
 | 114-115 | Practical PHP examples and navigating the function reference |
+| 116-123 | Composer, modern PHP, testing, security, PDO, REST APIs, application structure, and deployment |
 
 ## Chapter index
 
@@ -201,6 +202,10 @@ The complete chapter index is grouped by topic below. Each chapter is a standalo
 ## PHP references
 
 - [Chapter 115 - Navigate the PHP Function Reference](chapters/115-navigate-the-php-function-reference.md)
+
+## Modern PHP and application development
+
+- [Chapter 116 - Manage PHP Packages with Composer](chapters/116-manage-php-packages-with-composer.md)
 
 ## License
 
