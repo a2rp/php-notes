@@ -62,6 +62,8 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter b
 
 - [Chapter 031 - Repeat while a Condition Is True](chapters/031-repeat-while-a-condition-is-true.md)
 
+- [Chapter 032 - Run a do-while Loop](chapters/032-run-a-do-while-loop.md)
+
 - [Chapter 004 - Write Basic PHP Syntax](chapters/004-write-basic-php-syntax.md)
 
 - [Chapter 003 - Run PHP on Your Computer](chapters/003-run-php-on-your-computer.md)
