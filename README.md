@@ -133,3 +133,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 095 - Add Several MySQL Records Safely](chapters/095-insert-multiple-mysql-records.md)
 - [Chapter 096 - Protect Queries with Prepared Statements](chapters/096-protect-queries-with-prepared-statements.md)
 - [Chapter 097 - Read MySQL Records in PHP](chapters/097-read-mysql-records-in-php.md)
+- [Chapter 098 - Filter MySQL Records with WHERE](chapters/098-filter-mysql-records-with-where.md)
