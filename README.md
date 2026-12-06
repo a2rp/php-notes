@@ -97,3 +97,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 065 - Open, Read, and Close Files](chapters/065-open-read-and-close-files.md)
 - [Chapter 066 - Create and Write PHP Files](chapters/066-create-and-write-php-files.md)
 - [Chapter 067 - Accept File Uploads Safely](chapters/067-accept-file-uploads-safely.md)
+- [Chapter 068 - Read and Set Browser Cookies](chapters/068-read-and-set-browser-cookies.md)
