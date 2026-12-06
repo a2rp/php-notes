@@ -136,3 +136,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 098 - Filter MySQL Records with WHERE](chapters/098-filter-mysql-records-with-where.md)
 - [Chapter 099 - Sort MySQL Records with ORDER BY](chapters/099-sort-mysql-records-with-order-by.md)
 - [Chapter 100 - Delete a MySQL Record Safely](chapters/100-delete-a-mysql-record-safely.md)
+- [Chapter 101 - Update a MySQL Record Safely](chapters/101-update-a-mysql-record-safely.md)
