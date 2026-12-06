@@ -16,6 +16,8 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter b
 
 - [Chapter 008 - Understand PHP Variable Scope](chapters/008-understand-php-variable-scope.md)
 
+- [Chapter 009 - Display Output with echo and print](chapters/009-display-output-with-echo-and-print.md)
+
 - [Chapter 004 - Write Basic PHP Syntax](chapters/004-write-basic-php-syntax.md)
 
 - [Chapter 003 - Run PHP on Your Computer](chapters/003-run-php-on-your-computer.md)
