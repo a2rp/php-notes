@@ -112,3 +112,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 077 - Initialize Objects with Constructors](chapters/077-initialize-objects-with-constructors.md)
 - [Chapter 078 - Control Object Cleanup with Destructors](chapters/078-control-object-cleanup-with-destructors.md)
 - [Chapter 079 - Control Access to Object Members](chapters/079-control-access-to-object-members.md)
+- [Chapter 080 - Extend Classes with Inheritance](chapters/080-extend-classes-with-inheritance.md)
