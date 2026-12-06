@@ -102,3 +102,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 070 - Filter and Validate PHP Input](chapters/070-filter-and-validate-php-input.md)
 - [Chapter 071 - Apply Advanced PHP Filters](chapters/071-apply-advanced-php-filters.md)
 - [Chapter 072 - Pass Functions as Callbacks](chapters/072-pass-functions-as-callbacks.md)
+- [Chapter 073 - Encode and Decode JSON in PHP](chapters/073-encode-and-decode-json-in-php.md)
