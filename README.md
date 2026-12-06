@@ -84,3 +84,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 ## Forms and validation
 
 - [Chapter 057 - Send Form Data from HTML to PHP](chapters/057-send-form-data-from-html-to-php.md)
+- [Chapter 058 - Validate Form Input on the Server](chapters/058-validate-form-input-on-the-server.md)
