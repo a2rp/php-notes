@@ -6,8 +6,8 @@
 
 **Core idea:** PHP's DOM API represents XML as a document tree, which makes it possible to find nodes, inspect them, create new content, and save the updated document.
 
-| [Previous: Process XML with Expat Callbacks](106-process-xml-with-expat-callbacks.md) | [All chapters](../README.md) |
-| --- | :---: |
+| [Previous: Process XML with Expat Callbacks](106-process-xml-with-expat-callbacks.md) | [All chapters](../README.md) | [Next: Send Asynchronous Browser Requests](108-send-asynchronous-browser-requests.md) |
+| --- | :---: | ---: |
 
 ## Load an XML document into a DOM tree
 
@@ -160,5 +160,5 @@ echo $document->saveXML();
 
 The resulting book contains a `<reviewed>yes</reviewed>` child. The value is added as a text node, so it will be serialized safely as XML text.
 
-| [Previous: Process XML with Expat Callbacks](106-process-xml-with-expat-callbacks.md) | [All chapters](../README.md) |
-| --- | :---: |
+| [Previous: Process XML with Expat Callbacks](106-process-xml-with-expat-callbacks.md) | [All chapters](../README.md) | [Next: Send Asynchronous Browser Requests](108-send-asynchronous-browser-requests.md) |
+| --- | :---: | ---: |

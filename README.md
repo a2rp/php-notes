@@ -146,3 +146,7 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 105 - Read XML Nodes and Attributes](chapters/105-read-xml-nodes-and-attributes.md)
 - [Chapter 106 - Process XML with Expat Callbacks](chapters/106-process-xml-with-expat-callbacks.md)
 - [Chapter 107 - Explore XML Trees with DOM](chapters/107-explore-xml-trees-with-dom.md)
+
+## PHP and AJAX
+
+- [Chapter 108 - Send Asynchronous Browser Requests](chapters/108-send-asynchronous-browser-requests.md)
