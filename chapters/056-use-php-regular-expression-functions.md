@@ -6,8 +6,8 @@
 
 **Core idea:** Use PHP's `preg_*` functions to find, capture, replace, and split text by regular-expression patterns.
 
-| [Previous: Match Text with Regular Expressions](055-match-text-with-regular-expressions.md) | [All chapters](../README.md) |
-| --- | :---: |
+| [Previous: Match Text with Regular Expressions](055-match-text-with-regular-expressions.md) | [All chapters](../README.md) | [Next: Send Form Data from HTML to PHP](057-send-form-data-from-html-to-php.md) |
+| --- | :---: | ---: |
 
 ## Match and capture text with preg_match
 
@@ -85,6 +85,5 @@ echo "Numbers found: {$result}" . PHP_EOL;
 echo implode(", ", $matches[0]);
 ```
 
-| [Previous: Match Text with Regular Expressions](055-match-text-with-regular-expressions.md) | [All chapters](../README.md) |
-| --- | :---: |
-
+| [Previous: Match Text with Regular Expressions](055-match-text-with-regular-expressions.md) | [All chapters](../README.md) | [Next: Send Form Data from HTML to PHP](057-send-form-data-from-html-to-php.md) |
+| --- | :---: | ---: |
