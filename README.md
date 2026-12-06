@@ -130,3 +130,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 092 - Create a MySQL Table](chapters/092-create-a-mysql-table.md)
 - [Chapter 093 - Insert One MySQL Record](chapters/093-insert-one-mysql-record.md)
 - [Chapter 094 - Read the ID of a New MySQL Record](chapters/094-read-the-id-of-a-new-mysql-record.md)
+- [Chapter 095 - Add Several MySQL Records Safely](chapters/095-insert-multiple-mysql-records.md)
