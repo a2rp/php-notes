@@ -142,3 +142,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 ## PHP and XML
 
 - [Chapter 103 - Parse XML Documents in PHP](chapters/103-parse-xml-documents-in-php.md)
+- [Chapter 104 - Read XML with SimpleXML](chapters/104-read-xml-with-simplexml.md)
