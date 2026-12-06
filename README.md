@@ -152,3 +152,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 108 - Send Asynchronous Browser Requests](chapters/108-send-asynchronous-browser-requests.md)
 - [Chapter 109 - Handle AJAX Requests with PHP](chapters/109-handle-ajax-requests-with-php.md)
 - [Chapter 110 - Load Database Results without Reloading](chapters/110-load-database-results-without-reloading.md)
+- [Chapter 111 - Return XML from a PHP Endpoint](chapters/111-return-xml-from-a-php-endpoint.md)
