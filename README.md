@@ -82,6 +82,8 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter b
 
 - [Chapter 041 - Create Arrays with PHP Syntax](chapters/041-create-arrays-with-php-syntax.md)
 
+- [Chapter 042 - Read Values from Arrays](chapters/042-read-values-from-arrays.md)
+
 - [Chapter 004 - Write Basic PHP Syntax](chapters/004-write-basic-php-syntax.md)
 
 - [Chapter 003 - Run PHP on Your Computer](chapters/003-run-php-on-your-computer.md)
