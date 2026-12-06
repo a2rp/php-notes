@@ -100,3 +100,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 068 - Read and Set Browser Cookies](chapters/068-read-and-set-browser-cookies.md)
 - [Chapter 069 - Keep User State with PHP Sessions](chapters/069-keep-user-state-with-php-sessions.md)
 - [Chapter 070 - Filter and Validate PHP Input](chapters/070-filter-and-validate-php-input.md)
+- [Chapter 071 - Apply Advanced PHP Filters](chapters/071-apply-advanced-php-filters.md)
