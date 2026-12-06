@@ -154,3 +154,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 110 - Load Database Results without Reloading](chapters/110-load-database-results-without-reloading.md)
 - [Chapter 111 - Return XML from a PHP Endpoint](chapters/111-return-xml-from-a-php-endpoint.md)
 - [Chapter 112 - Build a Live Search with PHP and Fetch](chapters/112-build-a-live-search-with-php-and-fetch.md)
+- [Chapter 113 - Build a Protected AJAX Poll](chapters/113-build-a-protected-ajax-poll.md)

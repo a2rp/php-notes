@@ -6,7 +6,7 @@
 
 **Core idea:** A live search waits briefly while a person types, requests matching records from PHP, and updates accessible results without reloading the page.
 
-| [Previous: Return XML from a PHP Endpoint](111-return-xml-from-a-php-endpoint.md) | [All chapters](../README.md) | [Next: Build an AJAX Poll with PHP](113-build-an-ajax-poll-with-php.md) |
+| [Previous: Return XML from a PHP Endpoint](111-return-xml-from-a-php-endpoint.md) | [All chapters](../README.md) | [Next: Build a Protected AJAX Poll](113-build-a-protected-ajax-poll.md) |
 | --- | :---: | ---: |
 
 ## Make a search endpoint
@@ -134,5 +134,5 @@ The request counter prevents an older response from replacing newer results. The
 
 The endpoint and browser code above form the completed solution: the PHP handler validates the query, uses a prepared `LIKE` statement, and returns a maximum of ten items. The page debounces typing, cancels stale requests, reports loading, empty, and error states, and renders each result as text.
 
-| [Previous: Return XML from a PHP Endpoint](111-return-xml-from-a-php-endpoint.md) | [All chapters](../README.md) | [Next: Build an AJAX Poll with PHP](113-build-an-ajax-poll-with-php.md) |
+| [Previous: Return XML from a PHP Endpoint](111-return-xml-from-a-php-endpoint.md) | [All chapters](../README.md) | [Next: Build a Protected AJAX Poll](113-build-a-protected-ajax-poll.md) |
 | --- | :---: | ---: |
