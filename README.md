@@ -115,3 +115,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 080 - Extend Classes with Inheritance](chapters/080-extend-classes-with-inheritance.md)
 - [Chapter 081 - Define Constants in Classes](chapters/081-define-constants-in-classes.md)
 - [Chapter 082 - Design Base Types with Abstract Classes](chapters/082-design-base-types-with-abstract-classes.md)
+- [Chapter 083 - Require Behavior with Interfaces](chapters/083-require-behavior-with-interfaces.md)
