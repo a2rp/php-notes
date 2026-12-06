@@ -48,6 +48,8 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter b
 
 - [Chapter 024 - Combine Conditions with Logical Operators](chapters/024-combine-conditions-with-logical-operators.md)
 
+- [Chapter 025 - Handle Multiple Branches with elseif](chapters/025-handle-multiple-branches-with-elseif.md)
+
 - [Chapter 004 - Write Basic PHP Syntax](chapters/004-write-basic-php-syntax.md)
 
 - [Chapter 003 - Run PHP on Your Computer](chapters/003-run-php-on-your-computer.md)
