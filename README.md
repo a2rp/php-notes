@@ -102,6 +102,8 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter b
 
 - [Chapter 051 - Inspect Server Request Data](chapters/051-inspect-server-request-data.md)
 
+- [Chapter 052 - Read Input from $_REQUEST](chapters/052-read-input-from-request.md)
+
 - [Chapter 004 - Write Basic PHP Syntax](chapters/004-write-basic-php-syntax.md)
 
 - [Chapter 003 - Run PHP on Your Computer](chapters/003-run-php-on-your-computer.md)
