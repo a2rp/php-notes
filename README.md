@@ -155,3 +155,7 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 111 - Return XML from a PHP Endpoint](chapters/111-return-xml-from-a-php-endpoint.md)
 - [Chapter 112 - Build a Live Search with PHP and Fetch](chapters/112-build-a-live-search-with-php-and-fetch.md)
 - [Chapter 113 - Build a Protected AJAX Poll](chapters/113-build-a-protected-ajax-poll.md)
+
+## PHP examples
+
+- [Chapter 114 - Practice PHP with Complete Examples](chapters/114-practice-php-with-complete-examples.md)

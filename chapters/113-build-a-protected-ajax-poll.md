@@ -6,8 +6,8 @@
 
 **Core idea:** An AJAX poll sends a vote to PHP without a page reload, stores it safely, and returns updated results. The server must validate the choice and enforce voting rules.
 
-| [Previous: Build a Live Search with PHP and Fetch](112-build-a-live-search-with-php-and-fetch.md) | [All chapters](../README.md) |
-| --- | :---: |
+| [Previous: Build a Live Search with PHP and Fetch](112-build-a-live-search-with-php-and-fetch.md) | [All chapters](../README.md) | [Next: Practice PHP with Complete Examples](114-practice-php-with-complete-examples.md) |
+| --- | :---: | ---: |
 
 ## Design tables for options and votes
 
@@ -212,5 +212,5 @@ The database unique key is the final defense against duplicate votes. A producti
 
 The completed solution is the combination of the schema, CSRF-protected form, Fetch handler, and PHP endpoint above. It verifies the session and token, validates JSON and option ownership, relies on the database to reject duplicate votes, then queries and returns updated totals. The browser builds result rows with DOM elements and `textContent`, so poll labels are displayed safely.
 
-| [Previous: Build a Live Search with PHP and Fetch](112-build-a-live-search-with-php-and-fetch.md) | [All chapters](../README.md) |
-| --- | :---: |
+| [Previous: Build a Live Search with PHP and Fetch](112-build-a-live-search-with-php-and-fetch.md) | [All chapters](../README.md) | [Next: Practice PHP with Complete Examples](114-practice-php-with-complete-examples.md) |
+| --- | :---: | ---: |
