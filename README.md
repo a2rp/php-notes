@@ -144,3 +144,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 103 - Parse XML Documents in PHP](chapters/103-parse-xml-documents-in-php.md)
 - [Chapter 104 - Read XML with SimpleXML](chapters/104-read-xml-with-simplexml.md)
 - [Chapter 105 - Read XML Nodes and Attributes](chapters/105-read-xml-nodes-and-attributes.md)
+- [Chapter 106 - Process XML with Expat Callbacks](chapters/106-process-xml-with-expat-callbacks.md)
