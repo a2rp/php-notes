@@ -6,8 +6,8 @@
 
 **Core idea:** `LIMIT` caps the number of rows returned, and combining it with an offset creates pages of results.
 
-| [Previous: Update a MySQL Record Safely](101-update-a-mysql-record-safely.md) | [All chapters](../README.md) |
-| --- | :---: |
+| [Previous: Update a MySQL Record Safely](101-update-a-mysql-record-safely.md) | [All chapters](../README.md) | [Next: Parse XML Documents in PHP](103-parse-xml-documents-in-php.md) |
+| --- | :---: | ---: |
 
 ## Return only a few rows
 
@@ -102,5 +102,5 @@ while ($task = $result->fetch_assoc()) {
 
 The page number is validated and capped, page size is fixed by the app, and both numeric pagination values are bound as integers.
 
-| [Previous: Update a MySQL Record Safely](101-update-a-mysql-record-safely.md) | [All chapters](../README.md) |
-| --- | :---: |
+| [Previous: Update a MySQL Record Safely](101-update-a-mysql-record-safely.md) | [All chapters](../README.md) | [Next: Parse XML Documents in PHP](103-parse-xml-documents-in-php.md) |
+| --- | :---: | ---: |

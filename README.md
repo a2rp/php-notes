@@ -138,3 +138,7 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 100 - Delete a MySQL Record Safely](chapters/100-delete-a-mysql-record-safely.md)
 - [Chapter 101 - Update a MySQL Record Safely](chapters/101-update-a-mysql-record-safely.md)
 - [Chapter 102 - Limit MySQL Results](chapters/102-limit-mysql-results.md)
+
+## PHP and XML
+
+- [Chapter 103 - Parse XML Documents in PHP](chapters/103-parse-xml-documents-in-php.md)
