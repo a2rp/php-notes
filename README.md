@@ -92,3 +92,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 ## Dates and reusable application building blocks
 
 - [Chapter 062 - Format Dates and Times in PHP](chapters/062-format-dates-and-times-in-php.md)
+- [Chapter 063 - Reuse PHP Files with Include and Require](chapters/063-reuse-php-files-with-include-and-require.md)
