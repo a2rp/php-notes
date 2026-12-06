@@ -6,7 +6,7 @@
 
 **Core idea:** A browser can request data from a PHP endpoint in the background, then update part of a page without navigating away or reloading the entire document.
 
-| [Previous: Explore XML Trees with DOM](107-explore-xml-trees-with-dom.md) | [All chapters](../README.md) | [Next: Connect PHP Endpoints to AJAX](109-connect-php-endpoints-to-ajax.md) |
+| [Previous: Explore XML Trees with DOM](107-explore-xml-trees-with-dom.md) | [All chapters](../README.md) | [Next: Handle AJAX Requests with PHP](109-handle-ajax-requests-with-php.md) |
 | --- | :---: | ---: |
 
 ## Understand the request and response
@@ -110,5 +110,5 @@ document.querySelector("#greet").addEventListener("click", async () => {
 
 The matching PHP response can be `echo json_encode(["text" => "Hello from PHP!"]);` after setting the JSON content type.
 
-| [Previous: Explore XML Trees with DOM](107-explore-xml-trees-with-dom.md) | [All chapters](../README.md) | [Next: Connect PHP Endpoints to AJAX](109-connect-php-endpoints-to-ajax.md) |
+| [Previous: Explore XML Trees with DOM](107-explore-xml-trees-with-dom.md) | [All chapters](../README.md) | [Next: Handle AJAX Requests with PHP](109-handle-ajax-requests-with-php.md) |
 | --- | :---: | ---: |

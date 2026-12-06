@@ -150,3 +150,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 ## PHP and AJAX
 
 - [Chapter 108 - Send Asynchronous Browser Requests](chapters/108-send-asynchronous-browser-requests.md)
+- [Chapter 109 - Handle AJAX Requests with PHP](chapters/109-handle-ajax-requests-with-php.md)
