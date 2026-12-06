@@ -104,3 +104,7 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 072 - Pass Functions as Callbacks](chapters/072-pass-functions-as-callbacks.md)
 - [Chapter 073 - Encode and Decode JSON in PHP](chapters/073-encode-and-decode-json-in-php.md)
 - [Chapter 074 - Handle Exceptions in PHP](chapters/074-handle-exceptions-in-php.md)
+
+## Object-oriented PHP
+
+- [Chapter 075 - Model Real Things as PHP Objects](chapters/075-model-real-things-as-php-objects.md)

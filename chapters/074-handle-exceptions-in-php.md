@@ -6,8 +6,8 @@
 
 **Core idea:** Exceptions let code report an exceptional failure and pass control to a handler that can recover, respond clearly, or stop safely.
 
-| [Previous: Encode and Decode JSON in PHP](073-encode-and-decode-json-in-php.md) | [All chapters](../README.md) |
-| --- | :---: |
+| [Previous: Encode and Decode JSON in PHP](073-encode-and-decode-json-in-php.md) | [All chapters](../README.md) | [Next: Model Real Things as PHP Objects](075-model-real-things-as-php-objects.md) |
+| --- | :---: | ---: |
 
 ## Throw and catch an exception
 
@@ -183,5 +183,5 @@ try {
 
 The client receives a generic error while server logs retain debugging information. A production endpoint must also authenticate the requester and authorize the requested action.
 
-| [Previous: Encode and Decode JSON in PHP](073-encode-and-decode-json-in-php.md) | [All chapters](../README.md) |
-| --- | :---: |
+| [Previous: Encode and Decode JSON in PHP](073-encode-and-decode-json-in-php.md) | [All chapters](../README.md) | [Next: Model Real Things as PHP Objects](075-model-real-things-as-php-objects.md) |
+| --- | :---: | ---: |
