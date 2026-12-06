@@ -2,118 +2,81 @@
 
 Beginner-friendly PHP learning notes with original explanations, practical examples, solved questions, exercises, and coding challenges.
 
-Start with Chapter 001 and follow the numbered chapters in order. Each chapter builds on earlier ideas and includes worked practice.
+Start with Chapter 001 and follow the numbered chapters in order. Each chapter includes solved practice and Previous/Next navigation.
 
 ## PHP foundations
 
 - [Chapter 001 - Follow a Practical Path into PHP](chapters/001-follow-a-practical-path-into-php.md)
-
+- [Chapter 002 - Understand What PHP Does](chapters/002-understand-what-php-does.md)
+- [Chapter 003 - Run PHP on Your Computer](chapters/003-run-php-on-your-computer.md)
+- [Chapter 004 - Write Basic PHP Syntax](chapters/004-write-basic-php-syntax.md)
 - [Chapter 005 - Leave Useful PHP Comments](chapters/005-leave-useful-php-comments.md)
-
 - [Chapter 006 - Write Multiline PHP Comments](chapters/006-write-multiline-php-comments.md)
-
 - [Chapter 007 - Store Values in PHP Variables](chapters/007-store-values-in-php-variables.md)
-
 - [Chapter 008 - Understand PHP Variable Scope](chapters/008-understand-php-variable-scope.md)
-
 - [Chapter 009 - Display Output with echo and print](chapters/009-display-output-with-echo-and-print.md)
-
 - [Chapter 010 - Work with PHP Data Types](chapters/010-work-with-php-data-types.md)
 
+## Strings, numbers, and constants
+
 - [Chapter 011 - Build Text with PHP Strings](chapters/011-build-text-with-php-strings.md)
-
 - [Chapter 012 - Transform Text with String Functions](chapters/012-transform-text-with-string-functions.md)
-
 - [Chapter 013 - Modify PHP Strings Safely](chapters/013-modify-php-strings-safely.md)
-
 - [Chapter 014 - Join Strings with Concatenation](chapters/014-join-strings-with-concatenation.md)
-
 - [Chapter 015 - Extract Parts of a String](chapters/015-extract-parts-of-a-string.md)
-
 - [Chapter 016 - Escape Special Characters in Strings](chapters/016-escape-special-characters-in-strings.md)
-
 - [Chapter 017 - Work with PHP Numbers](chapters/017-work-with-php-numbers.md)
-
 - [Chapter 018 - Convert Values with Type Casting](chapters/018-convert-values-with-type-casting.md)
-
 - [Chapter 019 - Calculate with PHP Math Functions](chapters/019-calculate-with-php-math-functions.md)
-
 - [Chapter 020 - Define PHP Constants](chapters/020-define-php-constants.md)
-
 - [Chapter 021 - Read PHP Magic Constants](chapters/021-read-php-magic-constants.md)
 
+## Operators and decisions
+
 - [Chapter 022 - Choose PHP Operators](chapters/022-choose-php-operators.md)
-
 - [Chapter 023 - Make Decisions with if and else](chapters/023-make-decisions-with-if-else.md)
-
 - [Chapter 024 - Combine Conditions with Logical Operators](chapters/024-combine-conditions-with-logical-operators.md)
-
 - [Chapter 025 - Handle Multiple Branches with elseif](chapters/025-handle-multiple-branches-with-elseif.md)
-
 - [Chapter 026 - Use PHP Conditional Shorthand](chapters/026-use-php-conditional-shorthand.md)
-
 - [Chapter 027 - Check Conditions Within Conditions](chapters/027-check-conditions-within-conditions.md)
-
 - [Chapter 028 - Select a Case with switch](chapters/028-select-a-case-with-switch.md)
-
 - [Chapter 029 - Return Values with match](chapters/029-return-values-with-match.md)
 
+## Loops and functions
+
 - [Chapter 030 - Repeat Work with Loops](chapters/030-repeat-work-with-loops.md)
-
 - [Chapter 031 - Repeat while a Condition Is True](chapters/031-repeat-while-a-condition-is-true.md)
-
 - [Chapter 032 - Run a do-while Loop](chapters/032-run-a-do-while-loop.md)
-
 - [Chapter 033 - Count Repetitions with for](chapters/033-count-repetitions-with-for.md)
-
 - [Chapter 034 - Process Arrays with foreach](chapters/034-process-arrays-with-foreach.md)
-
 - [Chapter 035 - Stop a Loop with break](chapters/035-stop-a-loop-with-break.md)
-
 - [Chapter 036 - Skip an Iteration with continue](chapters/036-skip-an-iteration-with-continue.md)
-
 - [Chapter 037 - Create Reusable PHP Functions](chapters/037-create-reusable-php-functions.md)
 
+## Arrays
+
 - [Chapter 038 - Group Related Values in Arrays](chapters/038-group-related-values-in-arrays.md)
-
 - [Chapter 039 - Use Indexed PHP Arrays](chapters/039-use-indexed-php-arrays.md)
-
 - [Chapter 040 - Map Values with Associative Arrays](chapters/040-map-values-with-associative-arrays.md)
-
 - [Chapter 041 - Create Arrays with PHP Syntax](chapters/041-create-arrays-with-php-syntax.md)
-
 - [Chapter 042 - Read Values from Arrays](chapters/042-read-values-from-arrays.md)
-
 - [Chapter 043 - Update Array Values](chapters/043-update-array-values.md)
-
 - [Chapter 044 - Add Values to Arrays](chapters/044-add-values-to-arrays.md)
-
 - [Chapter 045 - Remove Values from Arrays](chapters/045-remove-values-from-arrays.md)
-
 - [Chapter 046 - Sort PHP Arrays](chapters/046-sort-php-arrays.md)
-
 - [Chapter 047 - Work with Multidimensional Arrays](chapters/047-work-with-multidimensional-arrays.md)
-
 - [Chapter 048 - Use Built-in Array Functions](chapters/048-use-built-in-array-functions.md)
 
+## Superglobals and web requests
+
 - [Chapter 049 - Explore PHP Superglobals](chapters/049-explore-php-superglobals.md)
-
 - [Chapter 050 - Read Global Data with $GLOBALS](chapters/050-read-global-data-with-globals.md)
-
 - [Chapter 051 - Inspect Server Request Data](chapters/051-inspect-server-request-data.md)
-
 - [Chapter 052 - Read Input from $_REQUEST](chapters/052-read-input-from-request.md)
-
 - [Chapter 053 - Handle Form Data with POST](chapters/053-handle-form-data-with-post.md)
-
 - [Chapter 054 - Read URL Query Data with GET](chapters/054-read-url-query-data-with-get.md)
 
+## Regular expressions
+
 - [Chapter 055 - Match Text with Regular Expressions](chapters/055-match-text-with-regular-expressions.md)
-
 - [Chapter 056 - Use PHP Regular Expression Functions](chapters/056-use-php-regular-expression-functions.md)
-
-- [Chapter 004 - Write Basic PHP Syntax](chapters/004-write-basic-php-syntax.md)
-
-- [Chapter 003 - Run PHP on Your Computer](chapters/003-run-php-on-your-computer.md)
-
-- [Chapter 002 - Understand What PHP Does](chapters/002-understand-what-php-does.md)
