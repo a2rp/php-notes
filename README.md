@@ -8,6 +8,8 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter b
 
 - [Chapter 001 - Follow a Practical Path into PHP](chapters/001-follow-a-practical-path-into-php.md)
 
+- [Chapter 004 - Write Basic PHP Syntax](chapters/004-write-basic-php-syntax.md)
+
 - [Chapter 003 - Run PHP on Your Computer](chapters/003-run-php-on-your-computer.md)
 
 - [Chapter 002 - Understand What PHP Does](chapters/002-understand-what-php-does.md)
