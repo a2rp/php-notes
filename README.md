@@ -210,6 +210,7 @@ The complete chapter index is grouped by topic below. Each chapter is a standalo
 - [Chapter 118 - Test PHP Code with PHPUnit](chapters/118-test-php-code-with-phpunit.md)
 - [Chapter 119 - Protect PHP Applications](chapters/119-protect-php-applications.md)
 - [Chapter 120 - Work with PDO and Reliable Database Transactions](chapters/120-work-with-pdo-and-database-transactions.md)
+- [Chapter 121 - Build a REST API with PHP](chapters/121-build-a-rest-api-with-php.md)
 
 ## License
 
