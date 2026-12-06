@@ -54,6 +54,8 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter b
 
 - [Chapter 027 - Check Conditions Within Conditions](chapters/027-check-conditions-within-conditions.md)
 
+- [Chapter 028 - Select a Case with switch](chapters/028-select-a-case-with-switch.md)
+
 - [Chapter 004 - Write Basic PHP Syntax](chapters/004-write-basic-php-syntax.md)
 
 - [Chapter 003 - Run PHP on Your Computer](chapters/003-run-php-on-your-computer.md)
