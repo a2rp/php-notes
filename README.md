@@ -1,8 +1,46 @@
 # PHP Notes
 
-Beginner-friendly PHP learning notes with original explanations, practical examples, solved questions, exercises, and coding challenges.
+A complete, beginner-friendly path for learning PHP through 115 numbered chapters. The notes move from PHP's first syntax and data types to forms, files, object-oriented programming, databases, XML, and asynchronous browser requests.
 
-Start with Chapter 001 and follow the numbered chapters in order. Each chapter includes solved practice and Previous/Next navigation.
+Examples and explanations are written for this course, with practical situations, review questions, solved exercises, and coding challenges. Work through the chapters in order so each new idea builds on earlier ones.
+
+## Start here
+
+Begin with [Chapter 001 - Follow a Practical Path into PHP](chapters/001-follow-a-practical-path-into-php.md). Read one chapter at a time, type the code examples yourself, and try each exercise before reading its solution. Use the Previous and Next links inside chapters to keep your place.
+
+You should be comfortable with basic computer use and reading simple HTML. The course introduces PHP concepts step by step. Chapters that use a database or a PHP extension explain the relevant tools and assumptions in their examples.
+
+## How to study
+
+1. Read the core idea and prerequisites at the beginning of a chapter.
+2. Type each example and predict what it will do before running it.
+3. Change sample values and test normal, empty, and invalid inputs.
+4. Attempt the review questions, exercises, and coding challenge before checking the worked answers.
+5. Follow the chapter links in order and revisit earlier notes when a later concept depends on them.
+
+Treat submitted data as untrusted, validate it for the task, and escape it for its output context. Keep database credentials and other secrets out of source files. The security chapters explain these practices in context.
+
+## Course map
+
+| Chapters | Learning area |
+| --- | --- |
+| 001-010 | PHP foundations, setup, syntax, variables, output, and data types |
+| 011-021 | Strings, numbers, casting, math, and constants |
+| 022-029 | Operators, conditions, `switch`, and `match` |
+| 030-037 | Loops and reusable functions |
+| 038-048 | Indexed, associative, and multidimensional arrays |
+| 049-056 | Superglobals, web request data, and regular expressions |
+| 057-061 | Forms, server-side validation, and a complete form |
+| 062-074 | Dates, reusable files, file operations, uploads, cookies, sessions, filters, JSON, and exceptions |
+| 075-088 | Classes, objects, inheritance, interfaces, traits, namespaces, and iterables |
+| 089-102 | MySQL connections, schema, prepared queries, and safe CRUD operations |
+| 103-107 | XML parsing with SimpleXML, Expat, and DOM |
+| 108-113 | Asynchronous browser requests, PHP endpoints, database results, live search, and polling |
+| 114-115 | Practical PHP examples and navigating the function reference |
+
+## Chapter index
+
+The complete chapter index is grouped by topic below. Each chapter is a standalone note with a link to its neighboring chapters.
 
 ## PHP foundations
 
@@ -163,3 +201,7 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 ## PHP references
 
 - [Chapter 115 - Navigate the PHP Function Reference](chapters/115-navigate-the-php-function-reference.md)
+
+## License
+
+These notes are available under the [MIT License](LICENSE).
