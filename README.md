@@ -74,6 +74,8 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter b
 
 - [Chapter 037 - Create Reusable PHP Functions](chapters/037-create-reusable-php-functions.md)
 
+- [Chapter 038 - Group Related Values in Arrays](chapters/038-group-related-values-in-arrays.md)
+
 - [Chapter 004 - Write Basic PHP Syntax](chapters/004-write-basic-php-syntax.md)
 
 - [Chapter 003 - Run PHP on Your Computer](chapters/003-run-php-on-your-computer.md)
