@@ -98,3 +98,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 066 - Create and Write PHP Files](chapters/066-create-and-write-php-files.md)
 - [Chapter 067 - Accept File Uploads Safely](chapters/067-accept-file-uploads-safely.md)
 - [Chapter 068 - Read and Set Browser Cookies](chapters/068-read-and-set-browser-cookies.md)
+- [Chapter 069 - Keep User State with PHP Sessions](chapters/069-keep-user-state-with-php-sessions.md)
