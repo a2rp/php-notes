@@ -159,3 +159,7 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 ## PHP examples
 
 - [Chapter 114 - Practice PHP with Complete Examples](chapters/114-practice-php-with-complete-examples.md)
+
+## PHP references
+
+- [Chapter 115 - Navigate the PHP Function Reference](chapters/115-navigate-the-php-function-reference.md)

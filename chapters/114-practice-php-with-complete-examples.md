@@ -6,8 +6,8 @@
 
 **Core idea:** Small, complete examples help connect PHP syntax to useful tasks. Read each example, predict its output, and then change its data to see how the result changes.
 
-| [Previous: Build a Protected AJAX Poll](113-build-a-protected-ajax-poll.md) | [All chapters](../README.md) |
-| --- | :---: |
+| [Previous: Build a Protected AJAX Poll](113-build-a-protected-ajax-poll.md) | [All chapters](../README.md) | [Next: Navigate the PHP Function Reference](115-navigate-the-php-function-reference.md) |
+| --- | :---: | ---: |
 
 ## Print values and build a message
 
@@ -236,5 +236,5 @@ echo json_encode($report, JSON_THROW_ON_ERROR | JSON_PRETTY_PRINT);
 
 The solved output contains three sessions, two active days, and 70 total minutes. The associative `$days` array ensures a day is counted once even if it has several sessions.
 
-| [Previous: Build a Protected AJAX Poll](113-build-a-protected-ajax-poll.md) | [All chapters](../README.md) |
-| --- | :---: |
+| [Previous: Build a Protected AJAX Poll](113-build-a-protected-ajax-poll.md) | [All chapters](../README.md) | [Next: Navigate the PHP Function Reference](115-navigate-the-php-function-reference.md) |
+| --- | :---: | ---: |
