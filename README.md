@@ -1,24 +1,63 @@
 # PHP Notes
 
-A complete, beginner-friendly path for learning PHP through 123 numbered chapters. The notes move from PHP's first syntax and data types to forms, files, object-oriented programming, databases, XML, asynchronous browser requests, Composer, modern PHP, testing, security, APIs, application structure, and deployment.
+A beginner-friendly PHP study course with 123 numbered chapters. It starts with syntax, variables, and control flow, then builds toward web forms, object-oriented code, databases, APIs, testing, security, and deployment.
 
-Examples and explanations are written for this course, with practical situations, review questions, solved exercises, and coding challenges. Work through the chapters in order so each new idea builds on earlier ones.
+Each chapter teaches the topic in original language and includes examples, review questions, solved exercises, and a solved coding challenge. Follow the chapters in order for a guided course, or use the chapter index to revisit a topic.
 
 ## Start here
 
-Begin with [Chapter 001 - Follow a Practical Path into PHP](chapters/001-follow-a-practical-path-into-php.md). Read one chapter at a time, type the code examples yourself, and try each exercise before reading its solution. Use the Previous and Next links inside chapters to keep your place.
+Begin with [Chapter 001 - Follow a Practical Path into PHP](chapters/001-follow-a-practical-path-into-php.md). The lessons assume basic computer use and familiarity with simple HTML, but no previous PHP experience. [Chapter 003 - Run PHP on Your Computer](chapters/003-run-php-on-your-computer.md) introduces the local setup. Database and Composer chapters explain their additional tools when they are needed.
 
-You should be comfortable with basic computer use and reading simple HTML. The course introduces PHP concepts step by step. Chapters that use a database or a PHP extension explain the relevant tools and assumptions in their examples.
+The notes repository contains lessons, not a ready-to-run application. Create small PHP files as you follow the examples. Keep a local copy of your practice code so you can experiment without changing the lesson files.
+
+## What you will learn
+
+- Write PHP scripts using variables, types, strings, arrays, conditions, loops, and functions.
+- Handle web requests, validate form data, manage sessions, work with files, and exchange JSON.
+- Organize code with classes, interfaces, namespaces, and Composer autoloading.
+- Connect PHP to MySQL with prepared statements and transactions.
+- Build small JSON endpoints and understand how browser requests work with PHP.
+- Add automated tests, apply common security practices, and prepare an application for deployment.
+
+The course focuses on learning core PHP and practical web development. It does not teach a particular framework such as Laravel or Symfony. Those can be studied after understanding the fundamentals here.
 
 ## How to study
 
 1. Read the core idea and prerequisites at the beginning of a chapter.
-2. Type each example and predict what it will do before running it.
-3. Change sample values and test normal, empty, and invalid inputs.
-4. Attempt the review questions, exercises, and coding challenge before checking the worked answers.
-5. Follow the chapter links in order and revisit earlier notes when a later concept depends on them.
+2. Type each example into your own file and predict the result before running it.
+3. Change values and test ordinary, empty, boundary, and invalid input.
+4. Attempt the review questions, exercises, and coding challenge before reading the worked solutions.
+5. Follow the Previous and Next links, and return to earlier chapters when a new idea depends on them.
+6. For database lessons, use a local practice database with sample data. Never experiment against production data.
+7. For Composer, testing, and deployment lessons, follow the tool requirements in the chapter and check that your installed PHP version supports the features used.
 
-Treat submitted data as untrusted, validate it for the task, and escape it for its output context. Keep database credentials and other secrets out of source files. The security chapters explain these practices in context.
+Treat request data as untrusted. Validate it for its purpose, use prepared statements for database values, and escape output for the context where it is rendered. Keep credentials and other secrets out of source files. The security and database chapters explain these practices in context.
+
+## Local tools
+
+Start with PHP and a code editor. A local web server is useful for chapters that use forms, sessions, cookies, or browser requests. MySQL and its PHP driver are needed for the database chapters. Composer is used in the modern PHP chapters for dependencies, autoloading, and test tools.
+
+For local practice only, PHP's built-in development server can serve a project whose public files are in a `public` directory:
+
+```bash
+php -S localhost:8000 -t public
+```
+
+Open `http://localhost:8000` in a browser. This server is for development and learning. Use a proper production web server and hosting configuration for a public application.
+
+## Learning path
+
+| Stage | Chapters | Focus |
+| --- | --- | --- |
+| PHP foundations | 001-037 | Setup, syntax, values, decisions, loops, and functions |
+| Data and request handling | 038-074 | Arrays, requests, regular expressions, forms, files, sessions, JSON, and errors |
+| Object-oriented PHP | 075-088 | Classes, inheritance, interfaces, namespaces, and iterables |
+| Data and browser integration | 089-115 | MySQL, XML, AJAX, worked examples, and the PHP function reference |
+| Practical application development | 116-123 | Composer, modern PHP, PHPUnit, security, PDO, REST APIs, architecture, and deployment |
+
+## Course boundaries
+
+The 123 chapters cover the topics currently included in this study course. They build a foundation for writing and understanding PHP applications. Framework-specific development, advanced cloud infrastructure, and specialized operations tooling are separate learning paths.
 
 ## Course map
 
@@ -37,7 +76,7 @@ Treat submitted data as untrusted, validate it for the task, and escape it for i
 | 103-107 | XML parsing with SimpleXML, Expat, and DOM |
 | 108-113 | Asynchronous browser requests, PHP endpoints, database results, live search, and polling |
 | 114-115 | Practical PHP examples and navigating the function reference |
-| 116-123 | Composer, modern PHP, testing, security, PDO, REST APIs, application structure, and deployment |
+| 116-123 | Composer, modern language features, PHPUnit, application security, PDO transactions, REST APIs, application structure, and deployment |
 
 ## Chapter index
 
