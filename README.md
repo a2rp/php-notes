@@ -99,3 +99,4 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 067 - Accept File Uploads Safely](chapters/067-accept-file-uploads-safely.md)
 - [Chapter 068 - Read and Set Browser Cookies](chapters/068-read-and-set-browser-cookies.md)
 - [Chapter 069 - Keep User State with PHP Sessions](chapters/069-keep-user-state-with-php-sessions.md)
+- [Chapter 070 - Filter and Validate PHP Input](chapters/070-filter-and-validate-php-input.md)
