@@ -206,6 +206,7 @@ The complete chapter index is grouped by topic below. Each chapter is a standalo
 ## Modern PHP and application development
 
 - [Chapter 116 - Manage PHP Packages with Composer](chapters/116-manage-php-packages-with-composer.md)
+- [Chapter 117 - Use Modern PHP Language Features](chapters/117-use-modern-php-language-features.md)
 
 ## License
 
