@@ -36,6 +36,8 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter b
 
 - [Chapter 018 - Convert Values with Type Casting](chapters/018-convert-values-with-type-casting.md)
 
+- [Chapter 019 - Calculate with PHP Math Functions](chapters/019-calculate-with-php-math-functions.md)
+
 - [Chapter 004 - Write Basic PHP Syntax](chapters/004-write-basic-php-syntax.md)
 
 - [Chapter 003 - Run PHP on Your Computer](chapters/003-run-php-on-your-computer.md)
