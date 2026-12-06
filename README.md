@@ -121,3 +121,7 @@ Start with Chapter 001 and follow the numbered chapters in order. Each chapter i
 - [Chapter 086 - Share State with Static Properties](chapters/086-share-state-with-static-properties.md)
 - [Chapter 087 - Organize Code with Namespaces](chapters/087-organize-code-with-namespaces.md)
 - [Chapter 088 - Build Functions for Iterable Values](chapters/088-build-functions-for-iterable-values.md)
+
+## PHP and MySQL
+
+- [Chapter 089 - Connect PHP to a MySQL Database](chapters/089-connect-php-to-a-mysql-database.md)

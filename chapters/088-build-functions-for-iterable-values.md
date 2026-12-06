@@ -6,8 +6,8 @@
 
 **Core idea:** The `iterable` type accepts arrays and objects that implement `Traversable`, allowing one function to process many kinds of sequences.
 
-| [Previous: Organize Code with Namespaces](087-organize-code-with-namespaces.md) | [All chapters](../README.md) |
-| --- | :---: |
+| [Previous: Organize Code with Namespaces](087-organize-code-with-namespaces.md) | [All chapters](../README.md) | [Next: Connect PHP to a MySQL Database](089-connect-php-to-a-mysql-database.md) |
+| --- | :---: | ---: |
 
 ## Use `iterable` as a type
 
@@ -180,5 +180,5 @@ print_r($summary);
 
 The function also accepts a generator such as `evenNumbers(10)` as long as its yielded values satisfy the numeric rule.
 
-| [Previous: Organize Code with Namespaces](087-organize-code-with-namespaces.md) | [All chapters](../README.md) |
-| --- | :---: |
+| [Previous: Organize Code with Namespaces](087-organize-code-with-namespaces.md) | [All chapters](../README.md) | [Next: Connect PHP to a MySQL Database](089-connect-php-to-a-mysql-database.md) |
+| --- | :---: | ---: |
