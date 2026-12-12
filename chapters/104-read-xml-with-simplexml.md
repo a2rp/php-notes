@@ -109,3 +109,7 @@ The result is `$15.00`. The values are checked before arithmetic rather than ass
 
 | [Previous: Parse XML Documents in PHP](103-parse-xml-documents-in-php.md) | [All chapters](../README.md) | [Next: Read XML Nodes and Attributes](105-read-xml-nodes-and-attributes.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [SimpleXML](https://www.php.net/manual/en/book.simplexml.php)

@@ -238,3 +238,7 @@ The solved output contains three sessions, two active days, and 70 total minutes
 
 | [Previous: Build a Protected AJAX Poll](113-build-a-protected-ajax-poll.md) | [All chapters](../README.md) | [Next: Navigate the PHP Function Reference](115-navigate-the-php-function-reference.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PHP Manual](https://www.php.net/manual/en/)

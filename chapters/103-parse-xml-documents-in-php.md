@@ -124,3 +124,7 @@ The sample prints `Books in the document: 3`. In reusable application code, rest
 
 | [Previous: Limit MySQL Results](102-limit-mysql-results.md) | [All chapters](../README.md) | [Next: Read XML with SimpleXML](104-read-xml-with-simplexml.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [XML parser functions](https://www.php.net/manual/en/book.xml.php)

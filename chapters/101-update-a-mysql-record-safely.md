@@ -108,3 +108,7 @@ Add authentication, row-level authorization, and CSRF validation in the request 
 
 | [Previous: Delete a MySQL Record Safely](100-delete-a-mysql-record-safely.md) | [All chapters](../README.md) | [Next: Limit MySQL Results](102-limit-mysql-results.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [MySQL UPDATE statement](https://dev.mysql.com/doc/refman/8.4/en/update.html)

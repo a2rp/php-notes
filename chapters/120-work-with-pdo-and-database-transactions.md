@@ -185,3 +185,7 @@ The function validates the IDs, uses placeholders for values, checks affected ro
 
 | [Previous: Protect PHP Applications](119-protect-php-applications.md) | [All chapters](../README.md) | [Next: Build a REST API with PHP](121-build-a-rest-api-with-php.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PDO transactions](https://www.php.net/manual/en/pdo.transactions.php)

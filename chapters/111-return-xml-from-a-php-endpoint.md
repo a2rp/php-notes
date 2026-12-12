@@ -119,3 +119,7 @@ This keeps the PHP response, XML parsing, and safe text rendering in separate st
 
 | [Previous: Load Database Results without Reloading](110-load-database-results-without-reloading.md) | [All chapters](../README.md) | [Next: Build a Live Search with PHP and Fetch](112-build-a-live-search-with-php-and-fetch.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [XMLWriter](https://www.php.net/manual/en/book.xmlwriter.php)

@@ -217,3 +217,7 @@ The endpoint bounds list results, validates data before insertion, uses prepared
 
 | [Previous: Work with PDO and Reliable Database Transactions](120-work-with-pdo-and-database-transactions.md) | [All chapters](../README.md) | [Next: Structure a PHP Application](122-structure-a-php-application.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [OWASP REST Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html)

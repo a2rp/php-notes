@@ -214,3 +214,7 @@ The completed solution is the combination of the schema, CSRF-protected form, Fe
 
 | [Previous: Build a Live Search with PHP and Fetch](112-build-a-live-search-with-php-and-fetch.md) | [All chapters](../README.md) | [Next: Practice PHP with Complete Examples](114-practice-php-with-complete-examples.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [OWASP REST Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html)

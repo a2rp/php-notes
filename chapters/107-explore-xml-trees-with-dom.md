@@ -162,3 +162,7 @@ The resulting book contains a `<reviewed>yes</reviewed>` child. The value is add
 
 | [Previous: Process XML with Expat Callbacks](106-process-xml-with-expat-callbacks.md) | [All chapters](../README.md) | [Next: Send Asynchronous Browser Requests](108-send-asynchronous-browser-requests.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [DOM extension](https://www.php.net/manual/en/book.dom.php)

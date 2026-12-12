@@ -112,3 +112,7 @@ The matching PHP response can be `echo json_encode(["text" => "Hello from PHP!"]
 
 | [Previous: Explore XML Trees with DOM](107-explore-xml-trees-with-dom.md) | [All chapters](../README.md) | [Next: Handle AJAX Requests with PHP](109-handle-ajax-requests-with-php.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API)

@@ -104,3 +104,7 @@ The page number is validated and capped, page size is fixed by the app, and both
 
 | [Previous: Update a MySQL Record Safely](101-update-a-mysql-record-safely.md) | [All chapters](../README.md) | [Next: Parse XML Documents in PHP](103-parse-xml-documents-in-php.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [MySQL LIMIT clause](https://dev.mysql.com/doc/refman/8.4/en/select.html)

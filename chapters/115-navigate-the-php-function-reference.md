@@ -159,3 +159,7 @@ The solution uses `trim()`, `array_map()`, `array_filter()`, `array_unique()`, `
 
 | [Previous: Practice PHP with Complete Examples](114-practice-php-with-complete-examples.md) | [All chapters](../README.md) |
 | --- | :---: |
+
+## References
+
+- [PHP function reference](https://www.php.net/manual/en/funcref.php)

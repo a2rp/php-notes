@@ -121,3 +121,7 @@ This prints the two books priced at 15.00 and 21.25. Text is escaped for its HTM
 
 | [Previous: Read XML with SimpleXML](104-read-xml-with-simplexml.md) | [All chapters](../README.md) | [Next: Process XML with Expat Callbacks](106-process-xml-with-expat-callbacks.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [SimpleXML elements](https://www.php.net/manual/en/simplexml.examples-basic.php)

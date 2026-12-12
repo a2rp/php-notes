@@ -203,3 +203,7 @@ The record uses promoted properties, an enum, a readonly ID, and a nullable comp
 
 | [Previous: Manage PHP Packages with Composer](116-manage-php-packages-with-composer.md) | [All chapters](../README.md) | [Next: Test PHP Code with PHPUnit](118-test-php-code-with-phpunit.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PHP language reference](https://www.php.net/manual/en/language.types.php)

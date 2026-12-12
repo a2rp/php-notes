@@ -146,3 +146,7 @@ The browser should still place `message` into the page with `textContent`, not `
 
 | [Previous: Send Asynchronous Browser Requests](108-send-asynchronous-browser-requests.md) | [All chapters](../README.md) | [Next: Load Database Results without Reloading](110-load-database-results-without-reloading.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Handling external variables](https://www.php.net/manual/en/language.variables.external.php)

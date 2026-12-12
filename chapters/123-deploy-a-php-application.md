@@ -118,3 +118,7 @@ This checklist creates repeatable releases and gives the team a way to detect an
 
 | [Previous: Structure a PHP Application](122-structure-a-php-application.md) | [All chapters](../README.md) |
 | --- | :---: |
+
+## References
+
+- [PHP production deployment](https://www.php.net/manual/en/install.php)

@@ -136,3 +136,7 @@ The endpoint and browser code above form the completed solution: the PHP handler
 
 | [Previous: Return XML from a PHP Endpoint](111-return-xml-from-a-php-endpoint.md) | [All chapters](../README.md) | [Next: Build a Protected AJAX Poll](113-build-a-protected-ajax-poll.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)

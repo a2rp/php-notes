@@ -173,3 +173,7 @@ The application must also confirm that the session user is permitted to edit thi
 
 | [Previous: Test PHP Code with PHPUnit](118-test-php-code-with-phpunit.md) | [All chapters](../README.md) | [Next: Work with PDO and Reliable Database Transactions](120-work-with-pdo-and-database-transactions.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [OWASP PHP Configuration Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/PHP_Configuration_Cheat_Sheet.html)

@@ -177,3 +177,7 @@ The output is `Ada, Lin`. The start event creates a string for each name, the ch
 
 | [Previous: Read XML Nodes and Attributes](105-read-xml-nodes-and-attributes.md) | [All chapters](../README.md) | [Next: Explore XML Trees with DOM](107-explore-xml-trees-with-dom.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [XML parser functions](https://www.php.net/manual/en/book.xml.php)

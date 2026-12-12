@@ -118,3 +118,7 @@ The browser can display each task with `textContent`, and use the numeric `is_co
 
 | [Previous: Handle AJAX Requests with PHP](109-handle-ajax-requests-with-php.md) | [All chapters](../README.md) | [Next: Return XML from a PHP Endpoint](111-return-xml-from-a-php-endpoint.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)

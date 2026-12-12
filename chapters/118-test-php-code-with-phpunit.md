@@ -197,3 +197,7 @@ The tests cover an ordinary discount, the 100 percent boundary, and invalid inpu
 
 | [Previous: Use Modern PHP Language Features](117-use-modern-php-language-features.md) | [All chapters](../README.md) | [Next: Protect PHP Applications](119-protect-php-applications.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PHPUnit documentation](https://docs.phpunit.de/en/12.0/)

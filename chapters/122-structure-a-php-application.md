@@ -236,3 +236,7 @@ The fake implements the same contract as the PDO repository. The test checks the
 
 | [Previous: Build a REST API with PHP](121-build-a-rest-api-with-php.md) | [All chapters](../README.md) | [Next: Deploy a PHP Application](123-deploy-a-php-application.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Composer autoloading](https://getcomposer.org/doc/01-basic-usage.md#autoloading)

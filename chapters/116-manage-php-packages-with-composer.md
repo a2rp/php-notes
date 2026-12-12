@@ -198,3 +198,7 @@ The autoloader finds both classes from their namespace and path. The output cont
 
 | [Previous: Navigate the PHP Function Reference](115-navigate-the-php-function-reference.md) | [All chapters](../README.md) | [Next: Use Modern PHP Language Features](117-use-modern-php-language-features.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Composer documentation](https://getcomposer.org/doc/)
