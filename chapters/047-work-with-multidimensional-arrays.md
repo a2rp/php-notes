@@ -84,3 +84,7 @@ echo number_format($average, 1);
 | [Previous: Sort PHP Arrays](046-sort-php-arrays.md) | [All chapters](../README.md) | [Next: Use Built-in Array Functions](048-use-built-in-array-functions.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Multidimensional arrays](https://www.php.net/manual/en/language.types.array.php)

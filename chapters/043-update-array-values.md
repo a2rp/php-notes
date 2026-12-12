@@ -75,3 +75,7 @@ print_r($stock);
 | [Previous: Read Values from Arrays](042-read-values-from-arrays.md) | [All chapters](../README.md) | [Next: Add Values to Arrays](044-add-values-to-arrays.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Array access and modification](https://www.php.net/manual/en/language.types.array.php)

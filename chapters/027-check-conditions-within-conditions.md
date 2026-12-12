@@ -97,3 +97,7 @@ if (!$signedIn) {
 | [Previous: Use PHP Conditional Shorthand](026-use-php-conditional-shorthand.md) | [All chapters](../README.md) | [Next: Select a Case with switch](028-select-a-case-with-switch.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Control structures](https://www.php.net/manual/en/language.control-structures.php)

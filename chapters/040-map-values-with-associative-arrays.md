@@ -78,3 +78,7 @@ echo "{$name} lives in {$city}.";
 | [Previous: Use Indexed PHP Arrays](039-use-indexed-php-arrays.md) | [All chapters](../README.md) | [Next: Create Arrays with PHP Syntax](041-create-arrays-with-php-syntax.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Associative arrays](https://www.php.net/manual/en/language.types.array.php)

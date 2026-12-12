@@ -74,3 +74,7 @@ echo "Total: {$total}";
 | [Previous: Return Values with match](029-return-values-with-match.md) | [All chapters](../README.md) | [Next: Repeat while a Condition Is True](031-repeat-while-a-condition-is-true.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Loops](https://www.php.net/manual/en/language.control-structures.php)

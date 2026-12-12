@@ -80,3 +80,7 @@ print_r($productIds);
 | [Previous: Add Values to Arrays](044-add-values-to-arrays.md) | [All chapters](../README.md) | [Next: Sort PHP Arrays](046-sort-php-arrays.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Array functions](https://www.php.net/manual/en/ref.array.php)

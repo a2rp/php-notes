@@ -75,3 +75,7 @@ for ($factor = 1; $factor <= 10; $factor++) {
 | [Previous: Run a do-while Loop](032-run-a-do-while-loop.md) | [All chapters](../README.md) | [Next: Process Arrays with foreach](034-process-arrays-with-foreach.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [for loops](https://www.php.net/manual/en/control-structures.for.php)

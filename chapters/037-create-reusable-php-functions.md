@@ -85,3 +85,7 @@ printf("$%.2f", discountedTotal(80.00, 15));
 | [Previous: Skip an Iteration with continue](036-skip-an-iteration-with-continue.md) | [All chapters](../README.md) | [Next: Group Related Values in Arrays](038-group-related-values-in-arrays.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Functions](https://www.php.net/manual/en/language.functions.php)

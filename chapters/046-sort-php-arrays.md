@@ -79,3 +79,7 @@ foreach ($products as $product) {
 | [Previous: Remove Values from Arrays](045-remove-values-from-arrays.md) | [All chapters](../README.md) | [Next: Work with Multidimensional Arrays](047-work-with-multidimensional-arrays.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Sorting arrays](https://www.php.net/manual/en/array.sorting.php)

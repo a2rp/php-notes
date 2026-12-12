@@ -84,3 +84,7 @@ echo formatAmount($currency, 25.5);
 | [Previous: Explore PHP Superglobals](049-explore-php-superglobals.md) | [All chapters](../README.md) | [Next: Inspect Server Request Data](051-inspect-server-request-data.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [$GLOBALS](https://www.php.net/manual/en/reserved.variables.globals.php)

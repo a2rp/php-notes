@@ -83,3 +83,7 @@ printf("Total: $%.2f", $total);
 | [Previous: Create Reusable PHP Functions](037-create-reusable-php-functions.md) | [All chapters](../README.md) | [Next: Use Indexed PHP Arrays](039-use-indexed-php-arrays.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Arrays](https://www.php.net/manual/en/language.types.array.php)

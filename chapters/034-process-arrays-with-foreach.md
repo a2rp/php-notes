@@ -77,3 +77,7 @@ foreach ($prices as $product => $price) {
 | [Previous: Count Repetitions with for](033-count-repetitions-with-for.md) | [All chapters](../README.md) | [Next: Stop a Loop with break](035-stop-a-loop-with-break.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [foreach](https://www.php.net/manual/en/control-structures.foreach.php)

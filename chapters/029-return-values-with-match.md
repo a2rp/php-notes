@@ -88,3 +88,7 @@ echo $day;
 | [Previous: Select a Case with switch](028-select-a-case-with-switch.md) | [All chapters](../README.md) | [Next: Repeat Work with Loops](030-repeat-work-with-loops.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [match expression](https://www.php.net/manual/en/control-structures.match.php)

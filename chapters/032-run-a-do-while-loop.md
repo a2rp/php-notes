@@ -74,3 +74,7 @@ do {
 | [Previous: Repeat while a Condition Is True](031-repeat-while-a-condition-is-true.md) | [All chapters](../README.md) | [Next: Count Repetitions with for](033-count-repetitions-with-for.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [do-while loops](https://www.php.net/manual/en/control-structures.do.while.php)

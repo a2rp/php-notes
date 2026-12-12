@@ -78,3 +78,7 @@ foreach ($shoppingList as $item) {
 | [Previous: Update Array Values](043-update-array-values.md) | [All chapters](../README.md) | [Next: Remove Values from Arrays](045-remove-values-from-arrays.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Array operators](https://www.php.net/manual/en/language.operators.array.php)

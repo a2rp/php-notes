@@ -80,3 +80,7 @@ print_r($unique);
 | [Previous: Work with Multidimensional Arrays](047-work-with-multidimensional-arrays.md) | [All chapters](../README.md) | [Next: Explore PHP Superglobals](049-explore-php-superglobals.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Array functions](https://www.php.net/manual/en/ref.array.php)

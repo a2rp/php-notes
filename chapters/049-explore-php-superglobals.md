@@ -72,3 +72,7 @@ echo '<p>Search: ' . htmlspecialchars($search, ENT_QUOTES, 'UTF-8') . '</p>';
 | [Previous: Use Built-in Array Functions](048-use-built-in-array-functions.md) | [All chapters](../README.md) | [Next: Read Global Data with $GLOBALS](050-read-global-data-with-globals.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Superglobals](https://www.php.net/manual/en/language.variables.superglobals.php)

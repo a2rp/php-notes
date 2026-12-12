@@ -75,3 +75,7 @@ echo $city;
 | [Previous: Create Arrays with PHP Syntax](041-create-arrays-with-php-syntax.md) | [All chapters](../README.md) | [Next: Update Array Values](043-update-array-values.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Array access](https://www.php.net/manual/en/language.types.array.php)

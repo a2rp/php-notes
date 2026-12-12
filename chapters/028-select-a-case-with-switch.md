@@ -88,3 +88,7 @@ echo $label;
 | [Previous: Check Conditions Within Conditions](027-check-conditions-within-conditions.md) | [All chapters](../README.md) | [Next: Return Values with match](029-return-values-with-match.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [switch](https://www.php.net/manual/en/control-structures.switch.php)

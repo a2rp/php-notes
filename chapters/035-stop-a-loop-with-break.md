@@ -75,3 +75,7 @@ echo $firstNegative ?? "No negative value";
 | [Previous: Process Arrays with foreach](034-process-arrays-with-foreach.md) | [All chapters](../README.md) | [Next: Skip an Iteration with continue](036-skip-an-iteration-with-continue.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [break](https://www.php.net/manual/en/control-structures.break.php)

@@ -69,3 +69,7 @@ foreach ($tasks as $index => $task) {
 | [Previous: Group Related Values in Arrays](038-group-related-values-in-arrays.md) | [All chapters](../README.md) | [Next: Map Values with Associative Arrays](040-map-values-with-associative-arrays.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Indexed arrays](https://www.php.net/manual/en/language.types.array.php)

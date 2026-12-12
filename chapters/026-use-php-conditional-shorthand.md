@@ -78,3 +78,7 @@ echo htmlspecialchars($label, ENT_QUOTES, 'UTF-8') . " - {$status}";
 | [Previous: Handle Multiple Branches with elseif](025-handle-multiple-branches-with-elseif.md) | [All chapters](../README.md) | [Next: Check Conditions Within Conditions](027-check-conditions-within-conditions.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Ternary operator](https://www.php.net/manual/en/language.operators.comparison.php#language.operators.comparison.ternary)

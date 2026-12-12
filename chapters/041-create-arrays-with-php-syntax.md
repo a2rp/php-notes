@@ -79,3 +79,7 @@ foreach ($schedule as $day => $activities) {
 | [Previous: Map Values with Associative Arrays](040-map-values-with-associative-arrays.md) | [All chapters](../README.md) | [Next: Read Values from Arrays](042-read-values-from-arrays.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Array syntax](https://www.php.net/manual/en/language.types.array.php)

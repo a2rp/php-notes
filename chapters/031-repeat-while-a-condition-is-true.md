@@ -82,3 +82,7 @@ echo $total;
 | [Previous: Repeat Work with Loops](030-repeat-work-with-loops.md) | [All chapters](../README.md) | [Next: Run a do-while Loop](032-run-a-do-while-loop.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [while loops](https://www.php.net/manual/en/control-structures.while.php)

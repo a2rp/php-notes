@@ -75,3 +75,7 @@ foreach ($values as $value) {
 | [Previous: Stop a Loop with break](035-stop-a-loop-with-break.md) | [All chapters](../README.md) | [Next: Create Reusable PHP Functions](037-create-reusable-php-functions.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [continue](https://www.php.net/manual/en/control-structures.continue.php)
