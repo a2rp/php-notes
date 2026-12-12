@@ -126,3 +126,7 @@ In an application, catch the error at the request boundary, log details safely, 
 
 | [Previous: Read the ID of a New MySQL Record](094-read-the-id-of-a-new-mysql-record.md) | [All chapters](../README.md) | [Next: Protect Queries with Prepared Statements](096-protect-queries-with-prepared-statements.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PDO prepared statements](https://www.php.net/manual/en/pdo.prepared-statements.php)

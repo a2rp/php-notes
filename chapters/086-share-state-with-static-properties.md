@@ -120,3 +120,7 @@ The count belongs to the class and increases when any new `Badge` is created.
 
 | [Previous: Call Static Class Methods](085-call-static-class-methods.md) | [All chapters](../README.md) | [Next: Organize Code with Namespaces](087-organize-code-with-namespaces.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Static properties](https://www.php.net/manual/en/language.oop5.static.php)

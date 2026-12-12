@@ -102,3 +102,7 @@ For a production form, also verify the request method and CSRF token before chan
 
 | [Previous: Create a MySQL Table](092-create-a-mysql-table.md) | [All chapters](../README.md) | [Next: Read the ID of a New MySQL Record](094-read-the-id-of-a-new-mysql-record.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PDO::exec](https://www.php.net/manual/en/pdo.exec.php)

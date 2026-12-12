@@ -182,3 +182,7 @@ The function also accepts a generator such as `evenNumbers(10)` as long as its y
 
 | [Previous: Organize Code with Namespaces](087-organize-code-with-namespaces.md) | [All chapters](../README.md) | [Next: Connect PHP to a MySQL Database](089-connect-php-to-a-mysql-database.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Iterable pseudo-type](https://www.php.net/manual/en/language.types.iterable.php)

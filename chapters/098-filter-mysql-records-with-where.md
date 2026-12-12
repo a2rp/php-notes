@@ -93,3 +93,7 @@ The integer value is bound instead of being concatenated into SQL. Escape the ta
 
 | [Previous: Read MySQL Records in PHP](097-read-mysql-records-in-php.md) | [All chapters](../README.md) | [Next: Sort MySQL Records with ORDER BY](099-sort-mysql-records-with-order-by.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [MySQL SELECT statement](https://dev.mysql.com/doc/refman/8.4/en/select.html)

@@ -137,3 +137,7 @@ try {
 
 | [Previous: Connect PHP to a MySQL Database](089-connect-php-to-a-mysql-database.md) | [All chapters](../README.md) | [Next: Create a MySQL Database](091-create-a-mysql-database.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PDO connections](https://www.php.net/manual/en/pdo.connections.php)

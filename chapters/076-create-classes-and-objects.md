@@ -145,3 +145,7 @@ foreach ($books as $book) {
 
 | [Previous: Model Real Things as PHP Objects](075-model-real-things-as-php-objects.md) | [All chapters](../README.md) | [Next: Initialize Objects with Constructors](077-initialize-objects-with-constructors.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Classes and objects](https://www.php.net/manual/en/language.oop5.php)

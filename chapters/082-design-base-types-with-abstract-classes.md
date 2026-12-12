@@ -131,3 +131,7 @@ echo htmlspecialchars($shape->summary(), ENT_QUOTES, "UTF-8");
 
 | [Previous: Define Constants in Classes](081-define-constants-in-classes.md) | [All chapters](../README.md) | [Next: Require Behavior with Interfaces](083-require-behavior-with-interfaces.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Abstraction](https://www.php.net/manual/en/language.oop5.abstract.php)

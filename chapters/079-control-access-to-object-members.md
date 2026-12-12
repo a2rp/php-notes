@@ -149,3 +149,7 @@ echo htmlspecialchars($item->details(), ENT_QUOTES, "UTF-8");
 
 | [Previous: Control Object Cleanup with Destructors](078-control-object-cleanup-with-destructors.md) | [All chapters](../README.md) | [Next: Extend Classes with Inheritance](080-extend-classes-with-inheritance.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Visibility](https://www.php.net/manual/en/language.oop5.visibility.php)

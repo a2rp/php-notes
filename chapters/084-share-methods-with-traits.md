@@ -156,3 +156,7 @@ echo htmlspecialchars($note->creationLabel(), ENT_QUOTES, "UTF-8");
 
 | [Previous: Require Behavior with Interfaces](083-require-behavior-with-interfaces.md) | [All chapters](../README.md) | [Next: Call Static Class Methods](085-call-static-class-methods.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Traits](https://www.php.net/manual/en/language.oop5.traits.php)

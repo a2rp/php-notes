@@ -76,3 +76,7 @@ Before using this in a real application, add authentication, authorization, and 
 
 | [Previous: Sort MySQL Records with ORDER BY](099-sort-mysql-records-with-order-by.md) | [All chapters](../README.md) | [Next: Update a MySQL Record Safely](101-update-a-mysql-record-safely.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [MySQL DELETE statement](https://dev.mysql.com/doc/refman/8.4/en/delete.html)

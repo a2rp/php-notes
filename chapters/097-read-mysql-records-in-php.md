@@ -87,3 +87,7 @@ If a query includes data supplied by a visitor, replace the fixed query with a p
 
 | [Previous: Protect Queries with Prepared Statements](096-protect-queries-with-prepared-statements.md) | [All chapters](../README.md) | [Next: Filter MySQL Records with WHERE](098-filter-mysql-records-with-where.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PDO::query](https://www.php.net/manual/en/pdo.query.php)

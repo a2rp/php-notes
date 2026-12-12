@@ -80,3 +80,7 @@ The integer cast makes the output intent explicit. If the ID is inserted into HT
 
 | [Previous: Insert One MySQL Record](093-insert-one-mysql-record.md) | [All chapters](../README.md) | [Next: Insert Multiple MySQL Records](095-insert-multiple-mysql-records.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PDO::lastInsertId](https://www.php.net/manual/en/pdo.lastinsertid.php)

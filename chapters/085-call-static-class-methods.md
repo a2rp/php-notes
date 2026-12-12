@@ -127,3 +127,7 @@ echo htmlspecialchars(DistanceFormatter::label($km, "km"), ENT_QUOTES, "UTF-8");
 
 | [Previous: Share Methods with Traits](084-share-methods-with-traits.md) | [All chapters](../README.md) | [Next: Share State with Static Properties](086-share-state-with-static-properties.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Static methods](https://www.php.net/manual/en/language.oop5.static.php)

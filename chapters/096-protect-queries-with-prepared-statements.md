@@ -116,3 +116,7 @@ The query is safe from SQL injection, and output escaping protects the HTML cont
 
 | [Previous: Add Several MySQL Records Safely](095-insert-multiple-mysql-records.md) | [All chapters](../README.md) | [Next: Read MySQL Records in PHP](097-read-mysql-records-in-php.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PDO prepared statements](https://www.php.net/manual/en/pdo.prepared-statements.php)

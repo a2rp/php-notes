@@ -132,3 +132,7 @@ echo htmlspecialchars($book->description(), ENT_QUOTES, "UTF-8");
 
 | [Previous: Control Access to Object Members](079-control-access-to-object-members.md) | [All chapters](../README.md) | [Next: Define Constants in Classes](081-define-constants-in-classes.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Object inheritance](https://www.php.net/manual/en/language.oop5.inheritance.php)

@@ -131,3 +131,7 @@ The explicit call is the reliable path. The destructor only reports that the cal
 
 | [Previous: Initialize Objects with Constructors](077-initialize-objects-with-constructors.md) | [All chapters](../README.md) | [Next: Control Access to Object Members](079-control-access-to-object-members.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Destructors](https://www.php.net/manual/en/language.oop5.decon.php)

@@ -161,3 +161,7 @@ echo htmlspecialchars($card->label(), ENT_QUOTES, "UTF-8");
 
 | [Previous: Create Classes and Objects](076-create-classes-and-objects.md) | [All chapters](../README.md) | [Next: Control Object Cleanup with Destructors](078-control-object-cleanup-with-destructors.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Constructors and destructors](https://www.php.net/manual/en/language.oop5.decon.php)

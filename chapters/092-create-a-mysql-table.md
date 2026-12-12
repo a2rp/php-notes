@@ -77,3 +77,7 @@ Use a schema migration if you later need to add columns or constraints to a tabl
 
 | [Previous: Create a MySQL Database](091-create-a-mysql-database.md) | [All chapters](../README.md) | [Next: Insert One MySQL Record](093-insert-one-mysql-record.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [MySQL CREATE TABLE](https://dev.mysql.com/doc/refman/8.4/en/create-table.html)

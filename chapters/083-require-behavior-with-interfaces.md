@@ -146,3 +146,7 @@ echo htmlspecialchars($result, ENT_QUOTES, "UTF-8");
 
 | [Previous: Design Base Types with Abstract Classes](082-design-base-types-with-abstract-classes.md) | [All chapters](../README.md) | [Next: Share Methods with Traits](084-share-methods-with-traits.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Object interfaces](https://www.php.net/manual/en/language.oop5.interfaces.php)

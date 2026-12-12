@@ -97,3 +97,7 @@ Run this from a protected setup command with an account allowed to create the da
 
 | [Previous: Open a MySQL Connection from PHP](090-open-a-mysql-connection-from-php.md) | [All chapters](../README.md) | [Next: Create a MySQL Table](092-create-a-mysql-table.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [MySQL CREATE DATABASE](https://dev.mysql.com/doc/refman/8.4/en/create-database.html)

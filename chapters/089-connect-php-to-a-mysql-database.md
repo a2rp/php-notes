@@ -84,3 +84,7 @@ The schema uses a primary key, a required text field, a default value, and a tim
 
 | [Previous: Build Functions for Iterable Values](088-build-functions-for-iterable-values.md) | [All chapters](../README.md) | [Next: Open a MySQL Connection from PHP](090-open-a-mysql-connection-from-php.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PDO_MYSQL](https://www.php.net/manual/en/ref.pdo-mysql.php)

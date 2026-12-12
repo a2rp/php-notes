@@ -137,3 +137,7 @@ The aliases make both `Item` classes clear at the call site.
 
 | [Previous: Share State with Static Properties](086-share-state-with-static-properties.md) | [All chapters](../README.md) | [Next: Build Functions for Iterable Values](088-build-functions-for-iterable-values.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Namespaces](https://www.php.net/manual/en/language.namespaces.php)

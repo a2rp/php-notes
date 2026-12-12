@@ -114,3 +114,7 @@ echo OrderStatus::isKnown($status) ? "Known status" : "Unknown status";
 
 | [Previous: Extend Classes with Inheritance](080-extend-classes-with-inheritance.md) | [All chapters](../README.md) | [Next: Design Base Types with Abstract Classes](082-design-base-types-with-abstract-classes.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Class constants](https://www.php.net/manual/en/language.oop5.constants.php)

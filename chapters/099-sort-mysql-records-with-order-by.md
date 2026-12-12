@@ -93,3 +93,7 @@ The query concatenates only allowlisted SQL identifiers and direction keywords, 
 
 | [Previous: Filter MySQL Records with WHERE](098-filter-mysql-records-with-where.md) | [All chapters](../README.md) | [Next: Delete a MySQL Record Safely](100-delete-a-mysql-record-safely.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [MySQL ORDER BY](https://dev.mysql.com/doc/refman/8.4/en/order-by-optimization.html)
