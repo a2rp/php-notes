@@ -139,3 +139,7 @@ This learning example demonstrates session state only. For a production state-ch
 
 | [Previous: Read and Set Browser Cookies](068-read-and-set-browser-cookies.md) | [All chapters](../README.md) | [Next: Filter and Validate PHP Input](070-filter-and-validate-php-input.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Sessions](https://www.php.net/manual/en/book.session.php)

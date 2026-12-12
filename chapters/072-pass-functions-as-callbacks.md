@@ -149,3 +149,7 @@ foreach ($labels as $label) {
 
 | [Previous: Apply Advanced PHP Filters](071-apply-advanced-php-filters.md) | [All chapters](../README.md) | [Next: Encode and Decode JSON in PHP](073-encode-and-decode-json-in-php.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Callable types](https://www.php.net/manual/en/language.types.callable.php)

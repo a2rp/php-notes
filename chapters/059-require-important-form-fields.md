@@ -195,3 +195,7 @@ $safeName = htmlspecialchars($displayName, ENT_QUOTES, "UTF-8");
 
 | [Previous: Validate Form Input on the Server](058-validate-form-input-on-the-server.md) | [All chapters](../README.md) | [Next: Validate Email Addresses and Website URLs](060-validate-email-addresses-and-website-urls.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Filter functions](https://www.php.net/manual/en/book.filter.php)

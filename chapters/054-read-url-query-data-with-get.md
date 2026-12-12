@@ -83,3 +83,7 @@ echo "Page " . $page;
 | [Previous: Handle Form Data with POST](053-handle-form-data-with-post.md) | [All chapters](../README.md) | [Next: Match Text with Regular Expressions](055-match-text-with-regular-expressions.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [$_GET](https://www.php.net/manual/en/reserved.variables.get.php)

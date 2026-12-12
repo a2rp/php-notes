@@ -87,3 +87,7 @@ echo implode(", ", $matches[0]);
 
 | [Previous: Match Text with Regular Expressions](055-match-text-with-regular-expressions.md) | [All chapters](../README.md) | [Next: Send Form Data from HTML to PHP](057-send-form-data-from-html-to-php.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [preg_match](https://www.php.net/manual/en/function.preg-match.php)

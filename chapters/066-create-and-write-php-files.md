@@ -161,3 +161,7 @@ For a production application, add CSRF protection and consider a database instea
 
 | [Previous: Open, Read, and Close Files](065-open-read-and-close-files.md) | [All chapters](../README.md) | [Next: Accept File Uploads Safely](067-accept-file-uploads-safely.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [file_put_contents](https://www.php.net/manual/en/function.file-put-contents.php)

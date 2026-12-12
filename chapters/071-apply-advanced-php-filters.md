@@ -188,3 +188,7 @@ $safeName = htmlspecialchars($normalized["name"], ENT_QUOTES, "UTF-8");
 
 | [Previous: Filter and Validate PHP Input](070-filter-and-validate-php-input.md) | [All chapters](../README.md) | [Next: Pass Functions as Callbacks](072-pass-functions-as-callbacks.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Filter extension](https://www.php.net/manual/en/book.filter.php)

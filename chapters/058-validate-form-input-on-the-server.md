@@ -201,3 +201,7 @@ In a real application, add CSRF protection for state-changing requests and store
 
 | [Previous: Send Form Data from HTML to PHP](057-send-form-data-from-html-to-php.md) | [All chapters](../README.md) | [Next: Require Important Form Fields](059-require-important-form-fields.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Input validation](https://www.php.net/manual/en/filter.examples.validation.php)

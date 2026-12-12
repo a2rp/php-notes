@@ -121,3 +121,7 @@ $content = is_file($path) && is_readable($path)
 
 | [Previous: Reuse PHP Files with Include and Require](063-reuse-php-files-with-include-and-require.md) | [All chapters](../README.md) | [Next: Open, Read, and Close Files](065-open-read-and-close-files.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Filesystem functions](https://www.php.net/manual/en/book.filesystem.php)

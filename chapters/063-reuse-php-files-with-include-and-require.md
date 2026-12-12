@@ -115,3 +115,7 @@ For another page, set a different `$title` and require the same template. A prod
 
 | [Previous: Format Dates and Times in PHP](062-format-dates-and-times-in-php.md) | [All chapters](../README.md) | [Next: Work with Files in PHP](064-work-with-files-in-php.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [include and require](https://www.php.net/manual/en/language.control-structures.php)

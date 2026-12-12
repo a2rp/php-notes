@@ -78,3 +78,7 @@ echo $valid ? "Valid code" : "Invalid code";
 | [Previous: Read URL Query Data with GET](054-read-url-query-data-with-get.md) | [All chapters](../README.md) | [Next: Use PHP Regular Expression Functions](056-use-php-regular-expression-functions.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [PCRE regular expressions](https://www.php.net/manual/en/book.pcre.php)

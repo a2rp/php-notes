@@ -72,3 +72,7 @@ echo htmlspecialchars($method, ENT_QUOTES, 'UTF-8');
 | [Previous: Read Global Data with $GLOBALS](050-read-global-data-with-globals.md) | [All chapters](../README.md) | [Next: Read Input from $_REQUEST](052-read-input-from-request.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [$_SERVER](https://www.php.net/manual/en/reserved.variables.server.php)

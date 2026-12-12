@@ -124,3 +124,7 @@ The displayed value above is the validated selection for this response. The brow
 
 | [Previous: Accept File Uploads Safely](067-accept-file-uploads-safely.md) | [All chapters](../README.md) | [Next: Keep User State with PHP Sessions](069-keep-user-state-with-php-sessions.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [setcookie](https://www.php.net/manual/en/function.setcookie.php)

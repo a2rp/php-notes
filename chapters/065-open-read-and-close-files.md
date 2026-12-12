@@ -142,3 +142,7 @@ echo "Non-empty tasks: " . $count;
 
 | [Previous: Work with Files in PHP](064-work-with-files-in-php.md) | [All chapters](../README.md) | [Next: Create and Write PHP Files](066-create-and-write-php-files.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [fopen](https://www.php.net/manual/en/function.fopen.php)

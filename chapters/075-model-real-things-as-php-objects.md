@@ -117,3 +117,7 @@ echo htmlspecialchars($item->label(), ENT_QUOTES, "UTF-8");
 
 | [Previous: Handle Exceptions in PHP](074-handle-exceptions-in-php.md) | [All chapters](../README.md) | [Next: Create Classes and Objects](076-create-classes-and-objects.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Classes and objects](https://www.php.net/manual/en/language.oop5.php)

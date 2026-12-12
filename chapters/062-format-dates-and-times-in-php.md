@@ -121,3 +121,7 @@ echo "Kolkata: " . $kolkataTime->format("l, F j, Y g:i A T");
 
 | [Previous: Build a Complete Validated PHP Form](061-build-a-complete-validated-php-form.md) | [All chapters](../README.md) | [Next: Reuse PHP Files with Include and Require](063-reuse-php-files-with-include-and-require.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Date and time functions](https://www.php.net/manual/en/book.datetime.php)

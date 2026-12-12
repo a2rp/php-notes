@@ -146,3 +146,7 @@ echo "Showing page " . $page;
 
 | [Previous: Keep User State with PHP Sessions](069-keep-user-state-with-php-sessions.md) | [All chapters](../README.md) | [Next: Apply Advanced PHP Filters](071-apply-advanced-php-filters.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Filter functions](https://www.php.net/manual/en/book.filter.php)

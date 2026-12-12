@@ -171,3 +171,7 @@ For a production form, validate that the submitted topic is one of the allowed c
 
 | [Previous: Use PHP Regular Expression Functions](056-use-php-regular-expression-functions.md) | [All chapters](../README.md) | [Next: Validate Form Input on the Server](058-validate-form-input-on-the-server.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Handling external variables](https://www.php.net/manual/en/language.variables.external.php)

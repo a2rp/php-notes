@@ -76,3 +76,7 @@ echo "Selected filter: " . htmlspecialchars($filter, ENT_QUOTES, 'UTF-8');
 | [Previous: Inspect Server Request Data](051-inspect-server-request-data.md) | [All chapters](../README.md) | [Next: Handle Form Data with POST](053-handle-form-data-with-post.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [$_REQUEST](https://www.php.net/manual/en/reserved.variables.request.php)

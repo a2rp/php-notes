@@ -197,3 +197,7 @@ $escape = static fn (string $value): string =>
 
 | [Previous: Require Important Form Fields](059-require-important-form-fields.md) | [All chapters](../README.md) | [Next: Build a Complete Validated PHP Form](061-build-a-complete-validated-php-form.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [FILTER_VALIDATE_EMAIL](https://www.php.net/manual/en/filter.filters.validate.php)

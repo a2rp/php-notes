@@ -141,3 +141,7 @@ In production, also check that the storage directory creation succeeded, configu
 
 | [Previous: Create and Write PHP Files](066-create-and-write-php-files.md) | [All chapters](../README.md) | [Next: Read and Set Browser Cookies](068-read-and-set-browser-cookies.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Handling file uploads](https://www.php.net/manual/en/features.file-upload.php)

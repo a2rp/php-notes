@@ -237,3 +237,7 @@ This solution validates the selected session against a server-side allowlist ins
 
 | [Previous: Validate Email Addresses and Website URLs](060-validate-email-addresses-and-website-urls.md) | [All chapters](../README.md) | [Next: Format Dates and Times in PHP](062-format-dates-and-times-in-php.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [PHP form validation](https://www.php.net/manual/en/filter.examples.validation.php)

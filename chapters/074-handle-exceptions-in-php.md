@@ -185,3 +185,7 @@ The client receives a generic error while server logs retain debugging informati
 
 | [Previous: Encode and Decode JSON in PHP](073-encode-and-decode-json-in-php.md) | [All chapters](../README.md) | [Next: Model Real Things as PHP Objects](075-model-real-things-as-php-objects.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [Exceptions](https://www.php.net/manual/en/language.exceptions.php)

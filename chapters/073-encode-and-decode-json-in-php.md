@@ -155,3 +155,7 @@ try {
 
 | [Previous: Pass Functions as Callbacks](072-pass-functions-as-callbacks.md) | [All chapters](../README.md) | [Next: Handle Exceptions in PHP](074-handle-exceptions-in-php.md) |
 | --- | :---: | ---: |
+
+## References
+
+- [JSON functions](https://www.php.net/manual/en/book.json.php)

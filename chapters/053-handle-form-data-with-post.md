@@ -93,3 +93,7 @@ if ($error !== null) {
 | [Previous: Read Input from $_REQUEST](052-read-input-from-request.md) | [All chapters](../README.md) | [Next: Read URL Query Data with GET](054-read-url-query-data-with-get.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [$_POST](https://www.php.net/manual/en/reserved.variables.post.php)
