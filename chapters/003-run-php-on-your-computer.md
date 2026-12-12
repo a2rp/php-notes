@@ -89,3 +89,7 @@ echo "Operating system: " . PHP_OS_FAMILY . PHP_EOL;
 | [Previous: Understand What PHP Does](002-understand-what-php-does.md) | [All chapters](../README.md) | [Next: Write Basic PHP Syntax](004-write-basic-php-syntax.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Installing PHP](https://www.php.net/manual/en/install.php)

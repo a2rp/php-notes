@@ -79,3 +79,7 @@ echo "I am studying " . $courseName . ".";
 | [Previous: Run PHP on Your Computer](003-run-php-on-your-computer.md) | [All chapters](../README.md) | [Next: Leave Useful PHP Comments](005-leave-useful-php-comments.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [PHP tags and basic syntax](https://www.php.net/manual/en/language.basic-syntax.php)

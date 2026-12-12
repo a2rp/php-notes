@@ -82,3 +82,7 @@ printf("%s costs $%.2f.", $productName, $price);
 | [Previous: Write Multiline PHP Comments](006-write-multiline-php-comments.md) | [All chapters](../README.md) | [Next: Understand PHP Variable Scope](008-understand-php-variable-scope.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Variables](https://www.php.net/manual/en/language.variables.basics.php)

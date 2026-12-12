@@ -88,3 +88,7 @@ $nextTopic = "PHP variables";
 
 | [All chapters](../README.md) | [Next: Understand What PHP Does](002-understand-what-php-does.md) |
 | --- | ---: |
+
+## References
+
+- [PHP Manual](https://www.php.net/manual/en/)

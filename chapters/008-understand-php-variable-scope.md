@@ -108,3 +108,7 @@ for ($i = 0; $i < 3; $i++) {
 | [Previous: Store Values in PHP Variables](007-store-values-in-php-variables.md) | [All chapters](../README.md) | [Next: Display Output with echo and print](009-display-output-with-echo-and-print.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Variable scope](https://www.php.net/manual/en/language.variables.scope.php)

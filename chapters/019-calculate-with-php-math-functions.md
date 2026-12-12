@@ -79,3 +79,7 @@ echo "Perimeter: " . (2 * ($width + $height));
 | [Previous: Convert Values with Type Casting](018-convert-values-with-type-casting.md) | [All chapters](../README.md) | [Next: Define PHP Constants](020-define-php-constants.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Math functions](https://www.php.net/manual/en/ref.math.php)

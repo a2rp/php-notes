@@ -75,3 +75,7 @@ echo ucwords($displayLabel);
 | [Previous: Transform Text with String Functions](012-transform-text-with-string-functions.md) | [All chapters](../README.md) | [Next: Join Strings with Concatenation](014-join-strings-with-concatenation.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [String functions](https://www.php.net/manual/en/ref.strings.php)

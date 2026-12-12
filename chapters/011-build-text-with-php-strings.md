@@ -85,3 +85,7 @@ echo $notice;
 | [Previous: Work with PHP Data Types](010-work-with-php-data-types.md) | [All chapters](../README.md) | [Next: Transform Text with String Functions](012-transform-text-with-string-functions.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Strings](https://www.php.net/manual/en/language.types.string.php)

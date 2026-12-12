@@ -83,3 +83,7 @@ echo in_array($coupon, $knownCoupons, true) ? "Coupon found" : "Unknown coupon";
 | [Previous: Build Text with PHP Strings](011-build-text-with-php-strings.md) | [All chapters](../README.md) | [Next: Modify PHP Strings Safely](013-modify-php-strings-safely.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [String functions](https://www.php.net/manual/en/ref.strings.php)

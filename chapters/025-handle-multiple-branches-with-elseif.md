@@ -84,3 +84,7 @@ echo $band;
 | [Previous: Combine Conditions with Logical Operators](024-combine-conditions-with-logical-operators.md) | [All chapters](../README.md) | [Next: Use PHP Conditional Shorthand](026-use-php-conditional-shorthand.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [if control structure](https://www.php.net/manual/en/control-structures.if.php)

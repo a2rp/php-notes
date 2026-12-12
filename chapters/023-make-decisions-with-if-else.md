@@ -81,3 +81,7 @@ if ($subtotal >= 50.00) {
 | [Previous: Choose PHP Operators](022-choose-php-operators.md) | [All chapters](../README.md) | [Next: Combine Conditions with Logical Operators](024-combine-conditions-with-logical-operators.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [if control structure](https://www.php.net/manual/en/control-structures.if.php)

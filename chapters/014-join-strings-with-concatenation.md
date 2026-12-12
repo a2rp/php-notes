@@ -83,3 +83,7 @@ echo implode(", ", $parts);
 | [Previous: Modify PHP Strings Safely](013-modify-php-strings-safely.md) | [All chapters](../README.md) | [Next: Extract Parts of a String](015-extract-parts-of-a-string.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [String operators](https://www.php.net/manual/en/language.operators.string.php)

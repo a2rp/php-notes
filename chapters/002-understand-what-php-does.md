@@ -89,3 +89,7 @@ $name = "Ravi";
 | [Previous: Follow a Practical Path into PHP](001-follow-a-practical-path-into-php.md) | [All chapters](../README.md) | [Next: Run PHP on Your Computer](003-run-php-on-your-computer.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Introduction to PHP](https://www.php.net/manual/en/introduction.php)

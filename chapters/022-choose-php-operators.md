@@ -75,3 +75,7 @@ echo $message . ($freeShipping ? " - free shipping" : " - shipping applies");
 | [Previous: Read PHP Magic Constants](021-read-php-magic-constants.md) | [All chapters](../README.md) | [Next: Make Decisions with if and else](023-make-decisions-with-if-else.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Operators](https://www.php.net/manual/en/language.operators.php)

@@ -80,3 +80,7 @@ echo $hasAccess ? "Access granted" : "Access denied";
 | [Previous: Make Decisions with if and else](023-make-decisions-with-if-else.md) | [All chapters](../README.md) | [Next: Handle Multiple Branches with elseif](025-handle-multiple-branches-with-elseif.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Logical operators](https://www.php.net/manual/en/language.operators.logical.php)

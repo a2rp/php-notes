@@ -73,3 +73,7 @@ printf("Tax: $%.2f", $tax);
 | [Previous: Calculate with PHP Math Functions](019-calculate-with-php-math-functions.md) | [All chapters](../README.md) | [Next: Read PHP Magic Constants](021-read-php-magic-constants.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Constants](https://www.php.net/manual/en/language.constants.php)

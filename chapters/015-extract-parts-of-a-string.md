@@ -82,3 +82,7 @@ echo codeNumber("ITEM-4821");
 | [Previous: Join Strings with Concatenation](014-join-strings-with-concatenation.md) | [All chapters](../README.md) | [Next: Escape Special Characters in Strings](016-escape-special-characters-in-strings.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [substr](https://www.php.net/manual/en/function.substr.php)

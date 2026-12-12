@@ -90,3 +90,7 @@ echo deliveryFee(32.00);
 | [Previous: Leave Useful PHP Comments](005-leave-useful-php-comments.md) | [All chapters](../README.md) | [Next: Store Values in PHP Variables](007-store-values-in-php-variables.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [PHP comments](https://www.php.net/manual/en/language.basic-syntax.comments.php)

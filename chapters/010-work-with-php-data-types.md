@@ -85,3 +85,7 @@ foreach ($values as $value) {
 | [Previous: Display Output with echo and print](009-display-output-with-echo-and-print.md) | [All chapters](../README.md) | [Next: Build Text with PHP Strings](011-build-text-with-php-strings.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [PHP types](https://www.php.net/manual/en/language.types.php)

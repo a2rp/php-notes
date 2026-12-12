@@ -80,3 +80,7 @@ print "The print construct returns 1.";
 | [Previous: Understand PHP Variable Scope](008-understand-php-variable-scope.md) | [All chapters](../README.md) | [Next: Work with PHP Data Types](010-work-with-php-data-types.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Output](https://www.php.net/manual/en/language.basic-syntax.php)

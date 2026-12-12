@@ -82,3 +82,7 @@ printf("Total: %d cents", $totalCents);
 | [Previous: Escape Special Characters in Strings](016-escape-special-characters-in-strings.md) | [All chapters](../README.md) | [Next: Convert Values with Type Casting](018-convert-values-with-type-casting.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Integers and floats](https://www.php.net/manual/en/language.types.integer.php)

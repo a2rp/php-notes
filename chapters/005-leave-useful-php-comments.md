@@ -81,3 +81,7 @@ echo $shippingLabel;
 | [Previous: Write Basic PHP Syntax](004-write-basic-php-syntax.md) | [All chapters](../README.md) | [Next: Write Multiline PHP Comments](006-write-multiline-php-comments.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [PHP comments](https://www.php.net/manual/en/language.basic-syntax.comments.php)

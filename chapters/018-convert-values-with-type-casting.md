@@ -83,3 +83,7 @@ if ($value === false) {
 | [Previous: Work with PHP Numbers](017-work-with-php-numbers.md) | [All chapters](../README.md) | [Next: Calculate with PHP Math Functions](019-calculate-with-php-math-functions.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Type juggling](https://www.php.net/manual/en/language.types.type-juggling.php)

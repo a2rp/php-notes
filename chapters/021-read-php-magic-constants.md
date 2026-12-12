@@ -86,3 +86,7 @@ error_log(diagnosticLabel());
 | [Previous: Define PHP Constants](020-define-php-constants.md) | [All chapters](../README.md) | [Next: Choose PHP Operators](022-choose-php-operators.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [Magic constants](https://www.php.net/manual/en/language.constants.magic.php)

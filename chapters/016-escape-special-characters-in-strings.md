@@ -75,3 +75,7 @@ echo '<h1>' . htmlspecialchars($name, ENT_QUOTES, 'UTF-8') . '</h1>';
 | [Previous: Extract Parts of a String](015-extract-parts-of-a-string.md) | [All chapters](../README.md) | [Next: Work with PHP Numbers](017-work-with-php-numbers.md) |
 | --- | :---: | ---: |
 
+
+## References
+
+- [String syntax](https://www.php.net/manual/en/language.types.string.php)
